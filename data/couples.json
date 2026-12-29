@@ -1,0 +1,444 @@
+[
+  {
+    "id": 1,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "ワカリア",
+    "characters": [
+      {
+        "id": 4,
+        "name": "ワカナ・サリュート"
+      },
+      {
+        "id": 3,
+        "name": "リアス"
+      }
+    ],
+    "sortOrder": 0
+  },
+  {
+    "id": 2,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "わかナル",
+    "characters": [
+      {
+        "id": 1,
+        "name": "本村若菜"
+      },
+      {
+        "id": 5,
+        "name": "ナルハ・ユミリティア"
+      }
+    ],
+    "sortOrder": 1
+  },
+  {
+    "id": 3,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "ナルワカ",
+    "characters": [
+      {
+        "id": 5,
+        "name": "ナルハ・ユミリティア"
+      },
+      {
+        "id": 4,
+        "name": "ワカナ・サリュート"
+      }
+    ],
+    "sortOrder": 2
+  },
+  {
+    "id": 4,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "ゆうかな",
+    "characters": [
+      {
+        "id": 6,
+        "name": "星月悠斗"
+      },
+      {
+        "id": 9,
+        "name": "本村叶矢"
+      }
+    ],
+    "sortOrder": 3
+  },
+  {
+    "id": 5,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "せいたく",
+    "characters": [
+      {
+        "id": 8,
+        "name": "鏑木聖夜"
+      },
+      {
+        "id": 7,
+        "name": "篠宮タクマ"
+      }
+    ],
+    "sortOrder": 4
+  },
+  {
+    "id": 6,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "せいかな",
+    "characters": [
+      {
+        "id": 8,
+        "name": "鏑木聖夜"
+      },
+      {
+        "id": 9,
+        "name": "本村叶矢"
+      }
+    ],
+    "sortOrder": 5
+  },
+  {
+    "id": 7,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "くるれお",
+    "characters": [
+      {
+        "id": 11,
+        "name": "夢野胡桃"
+      },
+      {
+        "id": 10,
+        "name": "篠宮レオン"
+      }
+    ],
+    "sortOrder": 6
+  },
+  {
+    "id": 8,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "らななぎ",
+    "characters": [
+      {
+        "id": 22,
+        "name": "宮瀬雷南"
+      },
+      {
+        "id": 20,
+        "name": "五十嵐凪子"
+      }
+    ],
+    "sortOrder": 7
+  },
+  {
+    "id": 9,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "うめきり",
+    "characters": [
+      {
+        "id": 24,
+        "name": "独古梅太郎"
+      },
+      {
+        "id": 25,
+        "name": "九十九霧"
+      }
+    ],
+    "sortOrder": 8
+  },
+  {
+    "id": 10,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "まゆねね",
+    "characters": [
+      {
+        "id": 26,
+        "name": "咲茉友良"
+      },
+      {
+        "id": 31,
+        "name": "寧々"
+      }
+    ],
+    "sortOrder": 9
+  },
+  {
+    "id": 11,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "ほまなぎ",
+    "characters": [
+      {
+        "id": 32,
+        "name": "六十田誉"
+      },
+      {
+        "id": 20,
+        "name": "五十嵐凪子"
+      }
+    ],
+    "sortOrder": 10
+  },
+  {
+    "id": 12,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "りんむく",
+    "characters": [
+      {
+        "id": 33,
+        "name": "懍祢"
+      },
+      {
+        "id": 27,
+        "name": "宮瀬向雲"
+      }
+    ],
+    "sortOrder": 11
+  },
+  {
+    "id": 13,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "啓レビ",
+    "characters": [
+      {
+        "id": 29,
+        "name": "蛍縷"
+      },
+      {
+        "id": 30,
+        "name": "レヴィ"
+      }
+    ],
+    "sortOrder": 12
+  },
+  {
+    "id": 14,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "せいはる",
+    "characters": [
+      {
+        "id": 45,
+        "name": "渡邉星"
+      },
+      {
+        "id": 39,
+        "name": "桐島春馬"
+      }
+    ],
+    "sortOrder": 13
+  },
+  {
+    "id": 15,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "よしあき",
+    "characters": [
+      {
+        "id": 46,
+        "name": "神成義彦"
+      },
+      {
+        "id": 40,
+        "name": "桐島秋人"
+      }
+    ],
+    "sortOrder": 14
+  },
+  {
+    "id": 16,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "るなわか",
+    "characters": [
+      {
+        "id": 13,
+        "name": "弓鳴月葉"
+      },
+      {
+        "id": 1,
+        "name": "本村若菜"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 17,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "アウグラ",
+    "characters": [
+      {
+        "id": 76,
+        "name": "アウランティウム"
+      },
+      {
+        "id": 78,
+        "name": "グラウカ"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 18,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "アズヴィ",
+    "characters": [
+      {
+        "id": 83,
+        "name": "アズレア"
+      },
+      {
+        "id": 79,
+        "name": "ヴィラ"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 19,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "サンフリ",
+    "characters": [
+      {
+        "id": 84,
+        "name": "サングィネア"
+      },
+      {
+        "id": 85,
+        "name": "フリグラ"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 20,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "インロゼ",
+    "characters": [
+      {
+        "id": 82,
+        "name": "インカーナ"
+      },
+      {
+        "id": 94,
+        "name": "ロゼア"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 21,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "アエレウ",
+    "characters": [
+      {
+        "id": 95,
+        "name": "アエネウス"
+      },
+      {
+        "id": 77,
+        "name": "レウス"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 22,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "みよしお",
+    "characters": [
+      {
+        "id": 70,
+        "name": "花牟礼観依"
+      },
+      {
+        "id": 73,
+        "name": "遊佐志桜"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 23,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "りょうしお",
+    "characters": [
+      {
+        "id": 75,
+        "name": "鳳凌羽"
+      },
+      {
+        "id": 73,
+        "name": "遊佐志桜"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 24,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "れいよう",
+    "characters": [
+      {
+        "id": 74,
+        "name": "鳳霊迦"
+      },
+      {
+        "id": 72,
+        "name": "徐悠然"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 25,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "しおはお",
+    "characters": [
+      {
+        "id": 73,
+        "name": "遊佐志桜"
+      },
+      {
+        "id": 71,
+        "name": "徐浩然"
+      }
+    ],
+    "sortOrder": 999
+  },
+  {
+    "id": 26,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "はおみよ",
+    "characters": [
+      {
+        "id": 71,
+        "name": "徐浩然"
+      },
+      {
+        "id": 70,
+        "name": "花牟礼観依"
+      }
+    ],
+    "sortOrder": 999
+  }
+]

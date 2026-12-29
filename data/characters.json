@@ -1,0 +1,3806 @@
+[
+  {
+    "id": 1,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "本村若菜",
+    "reading": "Motomura Wakana",
+    "catchphrase": "私は、英雄なんかになれないよ",
+    "themeColor": "#E8A15C",
+    "iconFile": "images/39abe8a4-1798267099215-k67wpfr.png",
+    "mainImageFile": "images/208865b1-1798267088553-ffqfc1n.png",
+    "gallery": [
+      {
+        "file": "images/c932d20c-img_1797641328090_egzyct2v_png.jpg",
+        "caption": ""
+      },
+      {
+        "file": "images/5f055ca0-img_1797641328520_7796qxft_jpg.jpg",
+        "caption": ""
+      },
+      {
+        "file": "images/19fb538c-img_1797641328817_g5tzxre0_jpg.jpg",
+        "caption": ""
+      },
+      {
+        "file": "images/5bd79e3d-img_1797641329394_k7rck3bx_jpg.jpg",
+        "caption": ""
+      }
+    ],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "165"
+      },
+      {
+        "label": "年齢",
+        "value": "18"
+      },
+      {
+        "label": "誕生日",
+        "value": "5/10"
+      },
+      {
+        "label": "趣味",
+        "value": "格闘ゲーム"
+      },
+      {
+        "label": "特技",
+        "value": "ゲーム（収益を得られるレベル）"
+      },
+      {
+        "label": "一人称",
+        "value": "私orお姉ちゃん"
+      },
+      {
+        "label": "性格",
+        "value": "陽気でハイテンションだが臆病な一面も"
+      },
+      {
+        "label": "好きなもの",
+        "value": "格闘ゲーム、弟"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "労働、野菜"
+      },
+      {
+        "label": "外見",
+        "value": "茶色でボサボサの長い髪に赤色の瞳"
+      },
+      {
+        "label": "学校",
+        "value": "本来は高校3年生だが、学校には行っていない"
+      },
+      {
+        "label": "生活",
+        "value": "引きこもりのゲームオタクで、24時間の半分以上をゲームに費やし、生活費のほとんどを稼いでいる"
+      },
+      {
+        "label": "家族",
+        "value": "弟・本村叶矢と二人暮らし。幼い頃に両親を亡くした"
+      }
+    ],
+    "sampleLines": [
+      "……こんなお姉ちゃんで、ごめんね",
+      "ま、待って待って！私の弟子って……一体どういうこと！？"
+    ],
+    "sortOrder": 0
+  },
+  {
+    "id": 2,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "本村叶矢",
+    "reading": "もとむら かなや",
+    "catchphrase": "姉ちゃん！またゲームしながら寝たの？",
+    "themeColor": "#E8A15C",
+    "iconFile": "images/ba194108-1798080285125-qjxc5zg.png",
+    "mainImageFile": "images/6490f33a-1798080242183-wwq28e0.png",
+    "gallery": [],
+    "basicProfile": "若菜の弟。家事全般を完璧にこなすしっかり者で、引きこもりの姉を心配している。昼食を用意して出かけ、洗濯や掃除、料理も担う。",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "男"
+      },
+      {
+        "label": "誕生日",
+        "value": "12月10日"
+      },
+      {
+        "label": "特技",
+        "value": "家事全般（掃除・洗濯・料理）"
+      },
+      {
+        "label": "一人称",
+        "value": "俺"
+      },
+      {
+        "label": "性格",
+        "value": "しっかり者で面倒見がよい。姉の若菜を心配している"
+      },
+      {
+        "label": "立場",
+        "value": "中学生"
+      },
+      {
+        "label": "家族",
+        "value": "姉・本村若菜と二人暮らし。幼い頃に両親を亡くした"
+      }
+    ],
+    "sampleLines": [
+      "朝どころか昼！もう、呼んでも返事無いから何かあったのかと思ったら……！",
+      "俺、出かけるから。昼ごはん冷蔵庫に入ってるのチンして食べて"
+    ],
+    "sortOrder": 1
+  },
+  {
+    "id": 3,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "リアス",
+    "reading": "リアス",
+    "catchphrase": "説明は後でする。いいか、絶対に顔を晒すな",
+    "themeColor": "#D9B44A",
+    "iconFile": "images/46441d8a-1797866065427-kkamagx.png",
+    "mainImageFile": "images/30c2dac5-1797864673067-ploo74r.png",
+    "gallery": [],
+    "basicProfile": "ワカナの旅の同行者。冷静で判断が早く、危険を察知する能力も高い。剣を召喚して冷たい衝撃波を放つことができる。",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "168"
+      },
+      {
+        "label": "年齢",
+        "value": "18"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "趣味",
+        "value": "サバイバル"
+      },
+      {
+        "label": "特技",
+        "value": "尾行への気づきなど、危険察知"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "魚の丸焼き"
+      },
+      {
+        "label": "一人称",
+        "value": "私"
+      },
+      {
+        "label": "性格",
+        "value": "冷静で判断が早い。口調はぶっきらぼうだが面倒見がよい"
+      },
+      {
+        "label": "外見",
+        "value": "金色の髪を二つに束ね、青いスカーフを巻いている。ターコイズ色の瞳"
+      },
+      {
+        "label": "能力",
+        "value": "魔法全般が得意だが、主に氷属性の魔法を使う。召喚武器は双剣"
+      },
+      {
+        "label": "身長（比較）",
+        "value": "ワカナ（本村若菜）より少し背が高い"
+      },
+      {
+        "label": "立場",
+        "value": "ワカナの旅の同行者。目的や行き先を知らされないまま同行している"
+      },
+      {
+        "label": "服装",
+        "value": "茶色いローブを着て顔を隠すことがある"
+      }
+    ],
+    "sampleLines": [
+      "お前の名前はワカナ。ワカナ・サリュートだ",
+      "顔を動かさず、歩きながら聞け……つけられている"
+    ],
+    "sortOrder": 2
+  },
+  {
+    "id": 4,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "ワカナ・サリュート",
+    "reading": "ワカナ・サリュート",
+    "catchphrase": "お待たせ、ヒーローの登場だ",
+    "themeColor": "#CC6C76",
+    "iconFile": "images/d16a69ad-1797897753681-jez9dv6.png",
+    "mainImageFile": "images/a6109713-1797897708648-pbou7y6.png",
+    "gallery": [],
+    "basicProfile": "異世界で指名手配されているワカナ本人。本村若菜とまったく同じ顔立ちで、世間からは「大悪党」と呼ばれている。一方で、ナルハからは「ヒーロー」と慕われている。",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "外見",
+        "value": "本村若菜とまったく同じ顔立ち。茶色い長い髪に赤い瞳"
+      },
+      {
+        "label": "装備",
+        "value": "大きな剣（刃は大切に手入れされている）、黒いグローブ、鞘をはめ込む金具付きのベルト"
+      },
+      {
+        "label": "立場",
+        "value": "指名手配犯（賞金200,000ドル）"
+      },
+      {
+        "label": "評判",
+        "value": "世間からは『大悪党』と呼ばれる一方、ナルハからは『ヒーロー』と慕われている"
+      },
+      {
+        "label": "関係",
+        "value": "リアスとは昔からの付き合いで、目的や行き先を告げずに旅へ誘った"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 3
+  },
+  {
+    "id": 5,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "ナルハ・ユミリティア",
+    "reading": "ナルハ・ユミリティア",
+    "catchphrase": "ワカナ様は僕のヒーローですから",
+    "themeColor": "#7FB069",
+    "iconFile": "images/7af2a923-1797906832615-24xr87i.png",
+    "mainImageFile": "images/cc194aa7-1797906781929-hzrxlqq.png",
+    "gallery": [],
+    "basicProfile": "ユミリティア家の貴族。ワカナを「ヒーロー」と慕い、弟子入りを願い出た。弱気だが、純粋で真っ直ぐな性格。",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "154"
+      },
+      {
+        "label": "年齢",
+        "value": "15"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "誕生日",
+        "value": "4/9"
+      },
+      {
+        "label": "趣味",
+        "value": "花を育てる事、読書"
+      },
+      {
+        "label": "特技",
+        "value": "花の種類、花言葉の記憶"
+      },
+      {
+        "label": "一人称",
+        "value": "僕"
+      },
+      {
+        "label": "性格",
+        "value": "弱気で臆病だが、純粋で真っ直ぐ。ワカナを強く慕っている"
+      },
+      {
+        "label": "好きなもの",
+        "value": "ワカナ様、植物"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "家、怒鳴り声、病院"
+      },
+      {
+        "label": "外見",
+        "value": "小柄で、エメラルド色の瞳。ふわふわした髪で、左目だけ隠れている。"
+      },
+      {
+        "label": "能力",
+        "value": "治癒魔法、防御魔法が得意。攻撃魔法は苦手。"
+      },
+      {
+        "label": "備考",
+        "value": "ワカナに弟子入りを願い出て、同行することになった"
+      },
+      {
+        "label": "身分",
+        "value": "かなり位の高い貴族、ユミリティア家"
+      },
+      {
+        "label": "服装",
+        "value": "ハーフパンツ"
+      },
+      {
+        "label": "特徴",
+        "value": "花のような香りがする"
+      }
+    ],
+    "sampleLines": [
+      "ひっ！ご、ごめんなさい……！",
+      "ワカナ様！僕を、貴女の弟子にしてください……！！",
+      "いえ、下僕でもいいです！手下でも！奴隷でも！ワカナ様にお供できるなら、なんでも……！"
+    ],
+    "sortOrder": 4
+  },
+  {
+    "id": 6,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "星月悠斗",
+    "reading": "ほしづき ゆうと",
+    "catchphrase": "僕は……皆の事をもっと知りたい。友人になりたい",
+    "themeColor": "#7FB3D9",
+    "iconFile": "images/6eb2194c-1798177653035-g8ip7no.png",
+    "mainImageFile": "images/330474db-1798177643461-hl0nb1j.png",
+    "gallery": [],
+    "basicProfile": "本が好きで、図書室の設備と地元から離れていることを理由に音高を選んだ。人の視線が苦手だが、叶矢たちと友人になりたいと強く願っている。",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "172cm（叶矢との身長差14cmから）"
+      },
+      {
+        "label": "年齢",
+        "value": "15歳（2ページ時点）"
+      },
+      {
+        "label": "誕生日",
+        "value": "11月7日"
+      },
+      {
+        "label": "学年・クラス",
+        "value": "音ヶ羽男子高等高校 1年B組"
+      },
+      {
+        "label": "一人称",
+        "value": "僕"
+      },
+      {
+        "label": "性格",
+        "value": "人見知りで人の視線が苦手。だが友人になりたいという気持ちは強い"
+      },
+      {
+        "label": "好きなもの",
+        "value": "小説（特に推理・ミステリー、SF）"
+      },
+      {
+        "label": "所属",
+        "value": "図書委員"
+      },
+      {
+        "label": "家族",
+        "value": "祖父が古本屋「星月書店」を営んでおり、その一部屋を借りて暮らしている"
+      },
+      {
+        "label": "外見",
+        "value": "絹のように柔らかい髪、青く静かで宝石のような瞳、透き通った色素の薄い肌、細く長い脚（叶矢の視点による描写）"
+      },
+      {
+        "label": "出身",
+        "value": "隣町の中学出身。地元から離れた音ヶ羽男子高等高校を選んだ"
+      },
+      {
+        "label": "恋愛観",
+        "value": "恋人はいないと答えており、恋愛感情を抱いたことがなく、恋愛描写にあまり感情移入したことはないと話している"
+      },
+      {
+        "label": "備考",
+        "value": "ゲームセンターに行ったことがなく、「ゲーセン」などの略語に疎い"
+      },
+      {
+        "label": "部屋",
+        "value": "祖父の家の六畳間。ベッドやカーテンはモノトーンで統一され、大きな本棚に小説が出版社ごとに整頓されて隙間なく収納されている"
+      },
+      {
+        "label": "スポーツ",
+        "value": "スポーツには縁がなく、運動する暇があれば本を読みたいと考えている"
+      }
+    ],
+    "sampleLines": [
+      "げえせんって……何？",
+      "……少し欠けてる方が王様でしょ？さっき印書いてたの見てた"
+    ],
+    "sortOrder": 5
+  },
+  {
+    "id": 7,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "篠宮タクマ",
+    "reading": "しのみやたくま",
+    "catchphrase": "じゃあ、私がもらってもいい？",
+    "themeColor": "#5B8DB8",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "レオンの双子の弟。ノルウェーから日本へ来て音高へ転入した。口が悪く自由奔放で、叶矢の悠斗への恋心をすぐに見抜いた。",
+    "profile": [
+      {
+        "label": "誕生日",
+        "value": "8月31日"
+      },
+      {
+        "label": "学年・クラス",
+        "value": "音ヶ羽男子高等高校 1年A組（転入生）"
+      },
+      {
+        "label": "一人称",
+        "value": "私"
+      },
+      {
+        "label": "性格",
+        "value": "口が悪く自由奔放。人の恋心を見抜くのが早い"
+      },
+      {
+        "label": "家族",
+        "value": "レオンの双子の弟。ノルウェーから日本へ来た"
+      },
+      {
+        "label": "外見",
+        "value": "レオンとそっくりな白銀の髪と水色の瞳。両側の横髪に黒いメッシュ"
+      },
+      {
+        "label": "備考",
+        "value": "ゲイであることを明かしている。悠斗に興味を持っている"
+      },
+      {
+        "label": "苦手なもの・トラウマ",
+        "value": "カッターナイフに触れたり見たりすると過去の記憶が蘇り、強く動揺して吐き気を催すことがある。首にあった“あれ”は現在は消えている"
+      },
+      {
+        "label": "関係（聖夜）",
+        "value": "恋人ではないが肉体関係のある関係。本人たちは利害の一致によるものと説明している"
+      },
+      {
+        "label": "挨拶の習慣",
+        "value": "頬を合わせる挨拶（チークキス）を普通に行う"
+      },
+      {
+        "label": "恋愛",
+        "value": "悠斗を顔がタイプだと言い、恋愛対象としてアタックすると宣言している"
+      },
+      {
+        "label": "趣味・得意なこと",
+        "value": "家庭用ゲームに詳しく、聖夜にゲームを教えることがある"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "人混みが嫌いで、以前は外に出ることも少なかった"
+      },
+      {
+        "label": "来日",
+        "value": "オスロから東京へ飛行機で来日した。日本に来るまでに3年かかった"
+      },
+      {
+        "label": "特徴",
+        "value": "相手によって口調や態度が大きく変わる（悠斗には甘えた声で話し、レオンや聖夜には口が悪い）"
+      }
+    ],
+    "sampleLines": [
+      "顔に書いてあるよ。ユウトが好きですーって",
+      "そんなの私には関係ない。気になるからアタックする、それだけ"
+    ],
+    "sortOrder": 6
+  },
+  {
+    "id": 8,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "鏑木聖夜",
+    "reading": "かぶらぎ せいや",
+    "catchphrase": "守りたいとかいう騎士精神なら残念、既に俺がいる",
+    "themeColor": "#8E6FB8",
+    "iconFile": "images/f6e66c41-1798177630658-eworqej.png",
+    "mainImageFile": "images/134fb5d6-1798177619186-wilqxwk.png",
+    "gallery": [],
+    "basicProfile": "叶矢の幼馴染。大人びていて感情が読み取りにくいが、叶矢を守る意識は強い。悠斗に対しては警戒心を見せている。",
+    "profile": [
+      {
+        "label": "誕生日",
+        "value": "12月25日"
+      },
+      {
+        "label": "学年・クラス",
+        "value": "音ヶ羽男子高等高校 1年A組"
+      },
+      {
+        "label": "一人称",
+        "value": "俺"
+      },
+      {
+        "label": "性格",
+        "value": "大人びていて感情が読み取りにくい。叶矢を守る意識が強い"
+      },
+      {
+        "label": "所属",
+        "value": "風紀委員"
+      },
+      {
+        "label": "外見",
+        "value": "赤い眼鏡、紫色の瞳"
+      },
+      {
+        "label": "関係",
+        "value": "叶矢の幼馴染で、家も近所"
+      },
+      {
+        "label": "外見（髪）",
+        "value": "藍色の髪。悠斗より少し背が高い"
+      },
+      {
+        "label": "関係（タクマ）",
+        "value": "恋人ではないが肉体関係のある関係。本人たちは利害の一致によるものと説明し、聖夜はタクマを悲しませるつもりはないと考えている"
+      },
+      {
+        "label": "性格（その他）",
+        "value": "意地悪でからかう面があるが、タクマの怯えを見た際は謝って寄り添った"
+      },
+      {
+        "label": "関係（叶矢・登校）",
+        "value": "家は叶矢の家から約100メートル先。小学生の時から一緒に登校する習慣がある"
+      }
+    ],
+    "sampleLines": [
+      "中途半端に理解するフリして友達ごっこを楽しみたいなら、今すぐ去ってくれないか",
+      "怖かったよな、痛かったよな。もう大丈夫だよ"
+    ],
+    "sortOrder": 7
+  },
+  {
+    "id": 9,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "本村叶矢",
+    "reading": "もとむら かなや",
+    "catchphrase": "おれは、悠斗さんとももっと仲良くなりたいって思ってます！",
+    "themeColor": "#E8A15C",
+    "iconFile": "images/bfba7e65-1798177574199-dboltuq.png",
+    "mainImageFile": "images/05ab3f52-1798177557351-3wlwep1.png",
+    "gallery": [],
+    "basicProfile": "明るく素直で、感情が顔に出やすい。身長158cmで、小学生や女子に間違えられることが悩み。悠斗に惹かれ始めている。",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "158cm"
+      },
+      {
+        "label": "誕生日",
+        "value": "12月10日"
+      },
+      {
+        "label": "学年・クラス",
+        "value": "音ヶ羽男子高等高校 1年A組"
+      },
+      {
+        "label": "一人称",
+        "value": "おれ"
+      },
+      {
+        "label": "性格",
+        "value": "明るく素直で、感情が顔に出やすい。寂しがり屋な一面もある"
+      },
+      {
+        "label": "好きなもの",
+        "value": "ぬいぐるみ集め、料理"
+      },
+      {
+        "label": "家族",
+        "value": "両親は10年前に事故で亡くなり、4歳上の姉は行方不明。現在は一人暮らし"
+      },
+      {
+        "label": "外見",
+        "value": "栗色の長い髪を一つに束ねている。炎のような色の大きな瞳"
+      },
+      {
+        "label": "関係（聖夜）",
+        "value": "家は約100メートル先で近所。幼稚園・小学校・町内会も同じ幼馴染で、小学生の時から一緒に登校する習慣がある。よく泊まりに行く仲"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "身長をからかわれること、女の人"
+      },
+      {
+        "label": "外見（その他）",
+        "value": "童顔で、健康的な肌色に桃色の頬。栗色の長髪は癖が強い"
+      },
+      {
+        "label": "部活",
+        "value": "5月時点では未所属で、スポーツ系の部活を希望して見学中（バスケ部は合わないと感じた）。後の短編では部活がある様子だが部名は未明"
+      },
+      {
+        "label": "読書",
+        "value": "普段は漫画中心で小説はほとんど読まない。購入するのはレシピ本が多い"
+      },
+      {
+        "label": "得意・習慣",
+        "value": "掃除好きで、ぬいぐるみの多い部屋も埃っぽくならない。仏壇に自分の分と行方不明の姉の分の線香をあげる"
+      },
+      {
+        "label": "目標",
+        "value": "筋トレなどで身長を伸ばす方法を探している"
+      },
+      {
+        "label": "癖",
+        "value": "テンパると叫びながら走り出すことがある"
+      },
+      {
+        "label": "家族（姉）",
+        "value": "短編『弟の彼氏』のあらすじでは、姉・本村若菜が登場する（本編では4歳上の姉は行方不明とされている）"
+      },
+      {
+        "label": "関係（短編『弟の彼氏』）",
+        "value": "あらすじでは、彼氏である星月悠斗が家に来ることになっている"
+      }
+    ],
+    "sampleLines": [
+      "うるせー！誰がチビだー！",
+      "……悠斗さんに命令したかったのにぃ"
+    ],
+    "sortOrder": 8
+  },
+  {
+    "id": 10,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "篠宮レオン",
+    "reading": "しのみや れおん",
+    "catchphrase": "私、こんな格好ですがれっきとした男です",
+    "themeColor": "#A8C3E8",
+    "iconFile": "images/f8934a4c-1798177599555-jdqsrww.png",
+    "mainImageFile": "images/276fd6df-1798177589656-v3u147g.png",
+    "gallery": [],
+    "basicProfile": "女子制服を着て音高に通う男子生徒。上品で穏やかな性格で、胡桃と付き合っている。双子の弟タクマを大切に思っている。",
+    "profile": [
+      {
+        "label": "誕生日",
+        "value": "8月31日"
+      },
+      {
+        "label": "学年・クラス",
+        "value": "音ヶ羽男子高等高校 1年B組"
+      },
+      {
+        "label": "一人称",
+        "value": "私"
+      },
+      {
+        "label": "性格",
+        "value": "上品で穏やか。胡桃の前では甘えた様子も見せる"
+      },
+      {
+        "label": "好きなもの",
+        "value": "ぬいぐるみ（胡桃に取ってもらったうさぎを大切にしている。叶矢のものと色違いでお揃い）、月（昔はタクマと部屋の窓からよく眺めていた）"
+      },
+      {
+        "label": "所属",
+        "value": "手芸部"
+      },
+      {
+        "label": "家族",
+        "value": "ノルウェーに実家があり、双子の弟タクマがいる。事情があって日本で暮らしている"
+      },
+      {
+        "label": "外見",
+        "value": "毛先が青みがかった白銀の髪、大きな赤いリボン、青い瞳。女子制服を着ている"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "日本の略称の把握に苦労している"
+      },
+      {
+        "label": "関係",
+        "value": "胡桃と付き合っている"
+      },
+      {
+        "label": "性格（その他）",
+        "value": "胡桃の慌てる姿を愛らしく思い、つい意地悪なことを言ってしまう悪い癖があると自覚している。タクマを悲しませる者は許さないと聖夜に告げた"
+      },
+      {
+        "label": "得意なこと",
+        "value": "ゲームセンターのゾンビシューティングで店内最高得点を出した"
+      },
+      {
+        "label": "住まい",
+        "value": "日本では叔母の家がある地域で暮らしている。タクマの転入後は同じ家で暮らすことになった"
+      },
+      {
+        "label": "仕草",
+        "value": "ベンチにハンカチを敷いて座るなど、所作が上品"
+      },
+      {
+        "label": "学業・評価",
+        "value": "中学時代、胡桃から成績優秀・文武両道・才色兼備と評されていた"
+      },
+      {
+        "label": "過去（胡桃との関係）",
+        "value": "中学時代から胡桃に構っており、屋上で二人で話すこともあった。胡桃を見ると故郷を思い出すと話したことがある"
+      }
+    ],
+    "sampleLines": [
+      "どうしても貴方の事が気になってしまうんです",
+      "タクマを悲しませたら、許さないから"
+    ],
+    "sortOrder": 9
+  },
+  {
+    "id": 11,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "夢野胡桃",
+    "reading": "ゆめの くるみ",
+    "catchphrase": "親睦を深めるには～、まずゲーセンに行くっす！",
+    "themeColor": "#D98E6A",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "明るく元気で、語尾に「っす」を付けて話す。レオンと付き合っており、レオンのことになると少し怖くなる。",
+    "profile": [
+      {
+        "label": "誕生日",
+        "value": "7月18日"
+      },
+      {
+        "label": "学年・クラス",
+        "value": "音ヶ羽男子高等高校 1年B組"
+      },
+      {
+        "label": "一人称",
+        "value": "俺"
+      },
+      {
+        "label": "性格",
+        "value": "明るく元気で面倒見がよい。レオンのことになると少し怖い"
+      },
+      {
+        "label": "好きなもの",
+        "value": "ゲームセンター（「親睦を深めるにはまずゲーセンに行くのが基本」と言う）"
+      },
+      {
+        "label": "所属",
+        "value": "バスケ部"
+      },
+      {
+        "label": "家族",
+        "value": "両親は蒸発しており、一人暮らし"
+      },
+      {
+        "label": "外見",
+        "value": "背が高く大きな体格だが身軽。バスケ部では高身長を活かしてダンクシュートを決める"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "ホラーゲーム"
+      },
+      {
+        "label": "特徴",
+        "value": "恋愛映画で大号泣するほど感情移入する"
+      },
+      {
+        "label": "関係",
+        "value": "レオンと付き合っている"
+      },
+      {
+        "label": "得意なこと",
+        "value": "クレーンゲームでぬいぐるみを取るのが上手い。人の関係の変化に対する勘が鋭い"
+      },
+      {
+        "label": "口調",
+        "value": "語尾に「っす」を付ける"
+      },
+      {
+        "label": "住人達",
+        "value": "自分にだけ見える“住人達”と暮らしており、友人たちにはその姿が見えない"
+      },
+      {
+        "label": "食生活",
+        "value": "一人暮らしの家にはカップ麺が山積みになっており、夕食にすることもある"
+      },
+      {
+        "label": "家族（叔母）",
+        "value": "親戚の叔母と2歳上の従兄弟がおり、叔母から手紙が届く"
+      },
+      {
+        "label": "過去（中学時代）",
+        "value": "立ち入り禁止の屋上の開け方を知っており、一人になりたい時によく屋上で過ごしていた。つまらない授業を抜け出すこともあった"
+      }
+    ],
+    "sampleLines": [
+      "親睦を深めるには～、まずゲーセンに行くっす！これ基本っすよ！",
+      "ゆうちゃん達に、皆は見えないんすから"
+    ],
+    "sortOrder": 10
+  },
+  {
+    "id": 12,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "因幡満",
+    "reading": "いなばみちる",
+    "catchphrase": "",
+    "themeColor": "#5C6670",
+    "iconFile": "images/7cab1e2a-1798511333556-ou9mdf8.png",
+    "mainImageFile": "images/583f05d6-1798511315132-lieleeh.png",
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "男"
+      },
+      {
+        "label": "身長",
+        "value": "190"
+      },
+      {
+        "label": "年齢",
+        "value": "19"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "誕生日",
+        "value": "4/26"
+      },
+      {
+        "label": "性格",
+        "value": "非常に暗く大人しい。天然な一面も"
+      },
+      {
+        "label": "好きなもの",
+        "value": "甘味、昼寝"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "虫"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "あんみつ"
+      },
+      {
+        "label": "能力",
+        "value": "神と契約を結び、悪霊を操れるようになった。主に除霊だが、呪力が強くなると召喚も可能になる"
+      },
+      {
+        "label": "一人称",
+        "value": "俺"
+      },
+      {
+        "label": "家族構成",
+        "value": "妹のみ"
+      },
+      {
+        "label": "霊視",
+        "value": "物心ついた頃から霊・妖が見える。14歳を過ぎた頃から攻撃的な霊が増えてきた"
+      }
+    ],
+    "sampleLines": [
+      "話聞いてください",
+      "雷迦は、俺の事が嫌いだろう？"
+    ],
+    "sortOrder": 11
+  },
+  {
+    "id": 13,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "弓鳴月葉",
+    "reading": "ゆみなりるなは",
+    "catchphrase": "",
+    "themeColor": "#4e7a27",
+    "iconFile": "images/584820e6-1798079731029-irvm2qq.png",
+    "mainImageFile": "images/9f62f50d-1798079716103-i7q4u23.png",
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "男"
+      },
+      {
+        "label": "身長",
+        "value": "160"
+      },
+      {
+        "label": "年齢",
+        "value": "20"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "誕生日",
+        "value": "4/6"
+      },
+      {
+        "label": "趣味",
+        "value": "フラワーアレンジメント"
+      },
+      {
+        "label": "特技",
+        "value": "花束作り"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "ほうれん草"
+      },
+      {
+        "label": "一人称",
+        "value": "僕"
+      },
+      {
+        "label": "性格",
+        "value": "大人しく臆病だが、好きな物に対しては積極的"
+      },
+      {
+        "label": "好きなもの",
+        "value": "花、お菓子、恋愛漫画"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "ホラー、人混み"
+      },
+      {
+        "label": "外見",
+        "value": "深緑色のふわふわしたショートヘア。前髪が長く、左目が隠れ気味。瞳の色は濃い緑色。"
+      },
+      {
+        "label": "能力",
+        "value": "なし"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 12
+  },
+  {
+    "id": 14,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "レイ・ベレル",
+    "reading": "",
+    "catchphrase": "久しいのぉ、ヒーロー・ワカナよ",
+    "themeColor": "#fff76b",
+    "iconFile": "images/d76af65c-1798081611833-g8o4h7n.png",
+    "mainImageFile": "images/61bbc4ac-1798081592962-8qu4v21.png",
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "154"
+      },
+      {
+        "label": "年齢",
+        "value": "？？？"
+      },
+      {
+        "label": "種族",
+        "value": "エルフ"
+      },
+      {
+        "label": "誕生日",
+        "value": "11/3"
+      },
+      {
+        "label": "趣味",
+        "value": "子供達の世話、魔法の研究"
+      },
+      {
+        "label": "特技",
+        "value": "変化魔法"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "エスカルゴ"
+      },
+      {
+        "label": "一人称",
+        "value": "ウチ"
+      },
+      {
+        "label": "性格",
+        "value": "穏やかで達観している。"
+      },
+      {
+        "label": "好きなもの",
+        "value": "絵画、子供達の笑顔"
+      },
+      {
+        "label": "苦手なもの",
+        "value": "悪い大人"
+      },
+      {
+        "label": "外見",
+        "value": "髪色は赤、まとめて三つ編みをして右側に下げている。前髪はパッツン。太眉でキリッとした顔付き。目の色は黄色"
+      },
+      {
+        "label": "能力",
+        "value": "全ての物を変化させることが出来る。自身にはずっと若返りの魔法をかけ続けている。"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 13
+  },
+  {
+    "id": 15,
+    "workId": 1,
+    "workTitle": "UNELESS HERO",
+    "name": "ミカエラ",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#7FB069",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 14
+  },
+  {
+    "id": 17,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "篠宮レイア",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#5FA8A0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 16
+  },
+  {
+    "id": 18,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "因幡真那",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#D98E6A",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "181"
+      },
+      {
+        "label": "年齢",
+        "value": "15歳"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "誕生日",
+        "value": "8/9"
+      },
+      {
+        "label": "一人称",
+        "value": "この真那"
+      },
+      {
+        "label": "関係",
+        "value": "因幡満の妹"
+      },
+      {
+        "label": "特徴",
+        "value": "女学校の生徒。常に刀を持ち歩き、身長が高く男性と間違えられやすい現役厨二病"
+      }
+    ],
+    "sampleLines": [
+      "この真那、生涯兄様を守り通すと誓います",
+      "も、盲点……。では、凪子殿はどうですか？"
+    ],
+    "sortOrder": 17
+  },
+  {
+    "id": 19,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "五十嵐奈津",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "15歳"
+      },
+      {
+        "label": "誕生日",
+        "value": "4月5日"
+      },
+      {
+        "label": "関係",
+        "value": "因幡真那の友人、五十嵐凪子の妹"
+      },
+      {
+        "label": "特徴",
+        "value": "女学校の生徒。スーパード天然"
+      },
+      {
+        "label": "口調",
+        "value": "語尾に「でござる」を使う"
+      }
+    ],
+    "sampleLines": [
+      "えっと、満はおにいちゃんみたいっておもってるから……ごめんなさいでござる",
+      "それはいい考えでござる〜！"
+    ],
+    "sortOrder": 18
+  },
+  {
+    "id": 20,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "五十嵐凪子",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#C9A227",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "24歳"
+      },
+      {
+        "label": "誕生日",
+        "value": "5月4日"
+      },
+      {
+        "label": "関係",
+        "value": "五十嵐奈津の姉、立花渚とは昔からの友人"
+      },
+      {
+        "label": "特徴",
+        "value": "昔ながらの甘味処のオーナー。京都弁。重度のシスコン。くノ一時代の話は禁句"
+      }
+    ],
+    "sampleLines": [
+      "許さへん！！！！",
+      "……そういう雷迦はんはどうなん？"
+    ],
+    "sortOrder": 19
+  },
+  {
+    "id": 21,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "宮瀬雷迦",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#E88CA0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "15歳"
+      },
+      {
+        "label": "誕生日",
+        "value": "8月3日"
+      },
+      {
+        "label": "一人称",
+        "value": "私"
+      },
+      {
+        "label": "関係",
+        "value": "真那と奈津の友人、宮瀬雷南の妹"
+      },
+      {
+        "label": "特徴",
+        "value": "女学校の生徒。気性は荒いがいい人。隠れ腐女子。満が好きだが雷南と付き合っていると思っており、梅×満は地雷"
+      }
+    ],
+    "sampleLines": [
+      "そっちは推してない！！！！！",
+      "べ、別に……嫌いとは、言ってない、じゃん"
+    ],
+    "sortOrder": 20
+  },
+  {
+    "id": 22,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "宮瀬雷南",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#E8A15C",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "18歳"
+      },
+      {
+        "label": "一人称",
+        "value": "僕"
+      },
+      {
+        "label": "関係",
+        "value": "宮瀬雷迦の兄、因幡満の友人"
+      },
+      {
+        "label": "特徴",
+        "value": "うさぎ好き。めるへんな小説を誰にも見せず書いているが満が偶然見た。数年前に渚を助けて惚れられているが本人は覚えていない"
+      },
+      {
+        "label": "口調",
+        "value": "丁寧語で話す"
+      }
+    ],
+    "sampleLines": [
+      "あー、すみません妹が。……何してるんですか？",
+      "いやあの、別に僕は満に興味ないというか……………その、僕には渚さんがいるので"
+    ],
+    "sortOrder": 21
+  },
+  {
+    "id": 23,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "立花渚",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#7FB3D9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "20歳"
+      },
+      {
+        "label": "誕生日",
+        "value": "5月5日"
+      },
+      {
+        "label": "一人称",
+        "value": "うち"
+      },
+      {
+        "label": "関係",
+        "value": "五十嵐凪子の友人"
+      },
+      {
+        "label": "特徴",
+        "value": "小さい頃から貧乏で花魁の元で働くことになった。博多弁でおっとり。雷南をダンナ様と呼んで籍を入れようと奮闘している"
+      }
+    ],
+    "sampleLines": [
+      "いくらみっちーがうちの恩人だからて、ダンナ様を渡すんは出来んとよ！",
+      "もうっ！うちもダンナ様んこと愛しとーとよ♡結婚しよ♡"
+    ],
+    "sortOrder": 22
+  },
+  {
+    "id": 24,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "独古梅太郎",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#CC6C76",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "19歳"
+      },
+      {
+        "label": "誕生日",
+        "value": "6月13日"
+      },
+      {
+        "label": "特技",
+        "value": "焼き菓子作り（霧に作って持ってきた）"
+      },
+      {
+        "label": "一人称",
+        "value": "俺"
+      },
+      {
+        "label": "関係",
+        "value": "九十九霧の幼馴染"
+      },
+      {
+        "label": "外見",
+        "value": "大きい身体。金糸雀色の瞳と硝子玉を持つ"
+      }
+    ],
+    "sampleLines": [
+      "霧、大丈夫か？少し休憩した方がいいと思うぞ",
+      "はは、どっちかってと婿に行きたいなぁ"
+    ],
+    "sortOrder": 23
+  },
+  {
+    "id": 25,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "九十九霧",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#7FB069",
+    "iconFile": "images/d26f6ac4-1798122940179-m90e3sp.png",
+    "mainImageFile": "images/39c5b510-1798122910170-zo2f3re.png",
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "150"
+      },
+      {
+        "label": "年齢",
+        "value": "19歳"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "一人称",
+        "value": "アタシ"
+      },
+      {
+        "label": "関係",
+        "value": "独古梅太郎の幼馴染"
+      }
+    ],
+    "sampleLines": [
+      "全く、不景気もどうにかならんかねぇ",
+      "…………甘い菓子なんて、口に合わなくて滅多に食べないんだけどねぇ"
+    ],
+    "sortOrder": 24
+  },
+  {
+    "id": 26,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "咲茉友良",
+    "reading": "さきまゆら",
+    "catchphrase": "",
+    "themeColor": "#9B7ED9",
+    "iconFile": "images/2ec37bfe-1798122983399-sqy0mje.png",
+    "mainImageFile": "images/c066f76c-1798122968911-ycrjnmk.png",
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "143"
+      },
+      {
+        "label": "年齢",
+        "value": "19歳"
+      },
+      {
+        "label": "誕生日",
+        "value": "4月1日"
+      },
+      {
+        "label": "特徴",
+        "value": "代々織手の家系で洋装に合う織物を主に織り、女性の服を着ている。実は殺し屋で、経営方針に異議を唱えた父親を殺害している。"
+      }
+    ],
+    "sampleLines": [
+      "満の嫁？そんなの出るわけなくない？",
+      "ぶっ殺すよ"
+    ],
+    "sortOrder": 25
+  },
+  {
+    "id": 27,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "宮瀬向雲",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#5FA8A0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "関係",
+        "value": "懍祢の嫁（故人）"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 26
+  },
+  {
+    "id": 28,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "翔",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#D98E6A",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性格",
+        "value": "満の「正嫁選手権」を勝手に企画するなど、茶目っ気がありお節介な一面がある"
+      },
+      {
+        "label": "一人称",
+        "value": "僕"
+      },
+      {
+        "label": "特徴",
+        "value": "森奥の廃墟となった神社でギリギリ生きている小さな神様。通常人には見えず、500年前に15歳で死去し、その死体姿を見た村人が神として保管したのが始まり。強力な呪術を使えるが信仰する人間が少なく力を発揮できず、満と出会って友達を増やすことで徐々に力を付ける。趣味は神楽笛で、羽衣を背負えば空も飛べる"
+      },
+      {
+        "label": "外見",
+        "value": "雪のような白髪で睫毛も白い。白の着物に赤い袴の巫女服のような姿で、一本歯の下駄を履いている。満から見て左側の目は包帯で隠れている"
+      }
+    ],
+    "sampleLines": [
+      "僕が見える？",
+      "満の正嫁選手権〜！"
+    ],
+    "sortOrder": 27
+  },
+  {
+    "id": 29,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "蛍縷",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "一人称",
+        "value": "俺"
+      },
+      {
+        "label": "特徴",
+        "value": "土蜘蛛で褐色肌の青年。翔の神社の側に住み着いて近くに来た人間を呪い殺して遊んでいたが、翔に救われて狛犬として仕えている。普段は足をしまっており術を使うときに背中から出てくる。翔以外に心を開かないがレヴィは例外"
+      }
+    ],
+    "sampleLines": [
+      "翔様が何をなさっているのか俺にはわからない……くそっ",
+      "犬じゃねぇ！"
+    ],
+    "sortOrder": 28
+  },
+  {
+    "id": 30,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "レヴィ",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#C9A227",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "享年23歳"
+      },
+      {
+        "label": "特徴",
+        "value": "オランダからの貿易船で日本へ来たドイツ人シスターの亡霊。翔に日本語を教わりながら少しずつ話せるようになり、蛍縷によく懐いている"
+      },
+      {
+        "label": "口調",
+        "value": "ひらがな交じりの片言の日本語で話す"
+      }
+    ],
+    "sampleLines": [
+      "だいじょうぶ、リュメルもいつか、あいを、しる……ね？"
+    ],
+    "sortOrder": 29
+  },
+  {
+    "id": 31,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "寧々",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#E88CA0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "誕生日",
+        "value": "5月1日"
+      },
+      {
+        "label": "特徴",
+        "value": "飼い主に角を折られショック死した羊の亡霊"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 30
+  },
+  {
+    "id": 32,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "六十田誉",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#E8A15C",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "特徴",
+        "value": "凪子のそばにいられなかった後悔から成仏できずにいた亡霊"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 31
+  },
+  {
+    "id": 33,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "懍祢",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#7FB3D9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性格",
+        "value": "蛍縷を「幼稚な犬っころ」とからかうなど、茶目っ気がある"
+      },
+      {
+        "label": "特徴",
+        "value": "鬼。宮瀬向雲の夫"
+      }
+    ],
+    "sampleLines": [
+      "表が騒がしいと思ったら、何してんの翔さん",
+      "あはは、幼稚な犬っころには愛がわからんか〜"
+    ],
+    "sortOrder": 32
+  },
+  {
+    "id": 34,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "文乃",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#CC6C76",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "特徴",
+        "value": "座敷わらし"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 33
+  },
+  {
+    "id": 36,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "宮瀬阿須那",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#9B7ED9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 35
+  },
+  {
+    "id": 38,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "桐島冬璃",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#D98E6A",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "誕生日",
+        "value": "11月22日"
+      },
+      {
+        "label": "学校",
+        "value": "高校生"
+      },
+      {
+        "label": "兄弟",
+        "value": "桐島家の長男。弟は次男・春馬、三男・秋人、末弟・夏目"
+      },
+      {
+        "label": "一人称",
+        "value": "私"
+      },
+      {
+        "label": "日課",
+        "value": "朝にエプロンをつけて弟たちの朝ごはんを用意し、給食のない自分の弁当も作る"
+      },
+      {
+        "label": "料理",
+        "value": "料理に慣れている。卵焼きは砂糖と塩、隠し味に少しのマヨネーズを加えるのが拘り"
+      },
+      {
+        "label": "エプロン",
+        "value": "ピンクのデニム生地で、胸元にクマのプリントと「MAMA」の刺繍がある。家族からのプレゼント"
+      }
+    ],
+    "sampleLines": [
+      "おはよう、夏目。朝ごはんもう出来てるわよ。先に顔洗って",
+      "秋人はそろそろ起きてくるでしょう。春馬は……大丈夫よ、そのうち起きてくるから"
+    ],
+    "sortOrder": 37
+  },
+  {
+    "id": 39,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "桐島春馬",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "兄弟",
+        "value": "桐島家の次男。冬璃の弟で、秋人・夏目の兄"
+      },
+      {
+        "label": "学年",
+        "value": "中学2年生"
+      },
+      {
+        "label": "生活",
+        "value": "家族の登校後に一人で朝ごはんを食べ、後片付けはしっかりする律儀な面がある"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 38
+  },
+  {
+    "id": 40,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "桐島秋人",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#C9A227",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "12歳"
+      },
+      {
+        "label": "兄弟",
+        "value": "桐島家の三男"
+      },
+      {
+        "label": "学年",
+        "value": "小学6年生"
+      },
+      {
+        "label": "性格",
+        "value": "12歳とは思えない程大人びている。「ちょっとワルい男」に憧れているが、女っ気は一切ない"
+      }
+    ],
+    "sampleLines": [
+      "…………ふぁあ、ねむ……",
+      "…………朝からうるせえな、はよ"
+    ],
+    "sortOrder": 39
+  },
+  {
+    "id": 41,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "桐島夏目",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#E88CA0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "兄弟",
+        "value": "桐島家の末弟"
+      },
+      {
+        "label": "学年",
+        "value": "小学5年生（この春から）"
+      },
+      {
+        "label": "性格",
+        "value": "とても素直で、思春期らしい反抗的な態度をとらない"
+      }
+    ],
+    "sampleLines": [
+      "おはよう、冬にぃ",
+      "は～い！あ、秋にぃと春にぃは起こした方がいいかな"
+    ],
+    "sortOrder": 40
+  },
+  {
+    "id": 42,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "雪那瑠空",
+    "reading": "せつなるきあ",
+    "catchphrase": "",
+    "themeColor": "#E8A15C",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "18歳・高校三年生"
+      },
+      {
+        "label": "誕生日",
+        "value": "3月8日"
+      },
+      {
+        "label": "関係",
+        "value": "冬璃と姫哉のクラスメイト"
+      },
+      {
+        "label": "特徴",
+        "value": "ヤンキーで冬璃が好き"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 41
+  },
+  {
+    "id": 43,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "上寺姫哉",
+    "reading": "かみでらひめや",
+    "catchphrase": "",
+    "themeColor": "#7FB3D9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "男"
+      },
+      {
+        "label": "身長",
+        "value": "188"
+      },
+      {
+        "label": "年齢",
+        "value": "18歳・高校三年生"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "誕生日",
+        "value": "4月5日"
+      },
+      {
+        "label": "関係",
+        "value": "夢野胡桃の従兄弟"
+      },
+      {
+        "label": "好きなもの",
+        "value": "小さい男の子。特に秋人がお気に入り"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 42
+  },
+  {
+    "id": 44,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "兵衛桃汰",
+    "reading": "ひょうえももた",
+    "catchphrase": "",
+    "themeColor": "#CC6C76",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "12歳・小学六年生"
+      },
+      {
+        "label": "関係",
+        "value": "秋人のクラスメイト"
+      },
+      {
+        "label": "好きなもの",
+        "value": "可愛いもの"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 43
+  },
+  {
+    "id": 45,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "渡邉星",
+    "reading": "わたなべせい",
+    "catchphrase": "",
+    "themeColor": "#7FB069",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "14歳・中学2年生"
+      },
+      {
+        "label": "関係",
+        "value": "春馬のクラスメイト"
+      },
+      {
+        "label": "特徴",
+        "value": "学級委員長"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 44
+  },
+  {
+    "id": 46,
+    "workId": 4,
+    "workTitle": "桐島",
+    "name": "神成義彦",
+    "reading": "かんなりよしひこ",
+    "catchphrase": "",
+    "themeColor": "#9B7ED9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "年齢",
+        "value": "11歳"
+      },
+      {
+        "label": "関係",
+        "value": "夏目のクラスメイト"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 45
+  },
+  {
+    "id": 47,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "兎上しゅう",
+    "reading": "うかみ",
+    "catchphrase": "",
+    "themeColor": "#5FA8A0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "1年・緑タイ 1-A"
+      },
+      {
+        "label": "属性",
+        "value": "委員長"
+      },
+      {
+        "label": "役職",
+        "value": "入学式の新入生代表"
+      },
+      {
+        "label": "所属",
+        "value": "生徒会"
+      },
+      {
+        "label": "関係",
+        "value": "志乃さくやは幼馴染"
+      },
+      {
+        "label": "外見",
+        "value": "くすんだ紫色の髪を高い位置で一つにまとめ、茶色いフレームの眼鏡。菫色の瞳"
+      }
+    ],
+    "sampleLines": [
+      "私は兎上しゅう。どうぞよろしく",
+      "違う！私じゃない！私はさくやを殺してない！"
+    ],
+    "sortOrder": 46
+  },
+  {
+    "id": 48,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "楢木みほ",
+    "reading": "ならき",
+    "catchphrase": "",
+    "themeColor": "#D98E6A",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "1年・緑タイ 1-A"
+      },
+      {
+        "label": "属性",
+        "value": "原宿系デコ"
+      },
+      {
+        "label": "外見",
+        "value": "短く切られた黄色の髪と若草色の瞳。色とりどりのヘアアクセサリーを沢山付けている"
+      },
+      {
+        "label": "推し",
+        "value": "神谷るきの大ファンで、二ヶ月前にライブを見に行った"
+      },
+      {
+        "label": "希望",
+        "value": "神谷るきの下で働きたくて生徒会への入会を希望している"
+      }
+    ],
+    "sampleLines": [
+      "私？私はみほ！楢木みほ！きっと同じクラスだよ！",
+      "えへへ、私も来ちゃった！だってあのるき様の下で働けるんでしょう？そんなのファンとして最高のご褒美じゃん！"
+    ],
+    "sortOrder": 47
+  },
+  {
+    "id": 49,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "姫ゆうり",
+    "reading": "ひめ",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "1年・緑タイ 1-A"
+      },
+      {
+        "label": "関係",
+        "value": "彩里めぐは遠い親戚で、「めぐお姉ちゃん」と呼ぶ"
+      },
+      {
+        "label": "外見",
+        "value": "黒髪（地毛）"
+      },
+      {
+        "label": "転入経緯",
+        "value": "元は地元の公立高校に通っていたが廃校になり、私立与羽根女子学園へ1年生として転入した（年齢では2年生相当だが単位不足のため）"
+      },
+      {
+        "label": "経験",
+        "value": "昔、剣道をやっていた"
+      }
+    ],
+    "sampleLines": [
+      "うーん、めぐお姉ちゃん何処にいるんだろう",
+      "そう、ですね。入れたらいいなって……"
+    ],
+    "sortOrder": 48
+  },
+  {
+    "id": 50,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "志乃さくや",
+    "reading": "しの",
+    "catchphrase": "",
+    "themeColor": "#C9A227",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "1年・緑タイ 1-B"
+      },
+      {
+        "label": "属性",
+        "value": "陸上部"
+      },
+      {
+        "label": "関係",
+        "value": "兎上しゅうの幼馴染"
+      },
+      {
+        "label": "外見",
+        "value": "銀髪をツインテールに結び、毛先を黒く染めている"
+      },
+      {
+        "label": "本編での経過",
+        "value": "第3話で、鍵の閉まった教室で遺体となって発見された"
+      }
+    ],
+    "sampleLines": [
+      "大変だよなぁ、黒い髪ってだけでなんか白い目でみられちまうんだろ？私のクラスにも何人かいるけど、なんか可哀想だよなあ",
+      "よろしく！しゅうに会いに来たら、何だか楽しそうに話す声が聞こえてさ！"
+    ],
+    "sortOrder": 49
+  },
+  {
+    "id": 51,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "蛇村さゆ",
+    "reading": "たむら",
+    "catchphrase": "",
+    "themeColor": "#E88CA0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "1年・緑タイ 1-B"
+      },
+      {
+        "label": "属性",
+        "value": "メデューサ"
+      },
+      {
+        "label": "家庭・所持品",
+        "value": "両親が厳しく、寮制で迎えが不要なため携帯電話を取り上げられ、所持していない"
+      }
+    ],
+    "sampleLines": [
+      "ごめんなさい……わたし、携帯を所持していないの",
+      "両親が厳しくて……。以前は下校の際の連絡用に持たされていたのだけど、ここは寮制だから迎えがいらないでしょう？だから取り上げられてしまったの"
+    ],
+    "sortOrder": 50
+  },
+  {
+    "id": 52,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "鞠そとね",
+    "reading": "まり",
+    "catchphrase": "",
+    "themeColor": "#E8A15C",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "1年・緑タイ 1-B"
+      },
+      {
+        "label": "属性",
+        "value": "花の妖精"
+      },
+      {
+        "label": "所属",
+        "value": "園芸部（新しく入った部員）"
+      },
+      {
+        "label": "習慣",
+        "value": "昼休みは必ず温室にいる"
+      }
+    ],
+    "sampleLines": [
+      "あ……わたし、いつも温室にいます。お昼休みは、必ず……"
+    ],
+    "sortOrder": 51
+  },
+  {
+    "id": 53,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "館むぎ",
+    "reading": "やかた",
+    "catchphrase": "",
+    "themeColor": "#7FB3D9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "1年・緑タイ 1-B"
+      },
+      {
+        "label": "属性",
+        "value": "お嬢様"
+      },
+      {
+        "label": "関係",
+        "value": "鞠そとねと昼休みに一緒にランチをしていた"
+      }
+    ],
+    "sampleLines": [
+      "ねえ、私が証言を代わってもいいかしら？",
+      "1年B組の館むぎですわ。お昼休みにはそとねと一緒にランチをしていましたの。"
+    ],
+    "sortOrder": 52
+  },
+  {
+    "id": 54,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "泰葉りな",
+    "reading": "やすは",
+    "catchphrase": "",
+    "themeColor": "#CC6C76",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "1年・緑タイ 1-B"
+      },
+      {
+        "label": "属性",
+        "value": "サイバー"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 53
+  },
+  {
+    "id": 55,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "藍いおり",
+    "reading": "あい",
+    "catchphrase": "",
+    "themeColor": "#7FB069",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "2年・青タイ 2-A"
+      },
+      {
+        "label": "属性",
+        "value": "刑事"
+      },
+      {
+        "label": "役職",
+        "value": "生徒会書記"
+      },
+      {
+        "label": "所属",
+        "value": "写真部"
+      }
+    ],
+    "sampleLines": [
+      "ども、いおりって言います。2年で生徒会書記兼写真部っす"
+    ],
+    "sortOrder": 54
+  },
+  {
+    "id": 56,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "百みなこ",
+    "reading": "もも",
+    "catchphrase": "",
+    "themeColor": "#9B7ED9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "2年・青タイ 2-A"
+      },
+      {
+        "label": "属性",
+        "value": "幽霊"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 55
+  },
+  {
+    "id": 57,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "佐々尾りと",
+    "reading": "ささお",
+    "catchphrase": "",
+    "themeColor": "#5FA8A0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "2年・青タイ 2-A"
+      },
+      {
+        "label": "属性",
+        "value": "保健委員・ロリ"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 56
+  },
+  {
+    "id": 58,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "瀬戸ゆりか",
+    "reading": "せと",
+    "catchphrase": "",
+    "themeColor": "#D98E6A",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "2年・青タイ 2-B"
+      },
+      {
+        "label": "属性",
+        "value": "ギャル"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 57
+  },
+  {
+    "id": 59,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "不破はずき",
+    "reading": "ふわ",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "2年・青タイ 2-B"
+      },
+      {
+        "label": "属性",
+        "value": "オタク"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 58
+  },
+  {
+    "id": 60,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "彩里めぐ",
+    "reading": "あやり",
+    "catchphrase": "",
+    "themeColor": "#C9A227",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "3年・赤タイ 3-A"
+      },
+      {
+        "label": "属性",
+        "value": "お姉さん属性"
+      },
+      {
+        "label": "役職",
+        "value": "生徒会副会長"
+      },
+      {
+        "label": "関係",
+        "value": "彩里家の長女。姫ゆうりの遠い親戚"
+      },
+      {
+        "label": "外見",
+        "value": "茶色がかった髪を緑のリボンで一つに結び、新緑色の瞳。スクエア型のピン／バレッタを付けている"
+      }
+    ],
+    "sampleLines": [
+      "あら、ごめんなさい。さっきまで来客があったのよ。今片づけるからちょっと待ってね",
+      "帰り道には気を付けるのよ"
+    ],
+    "sortOrder": 59
+  },
+  {
+    "id": 61,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "神谷るき",
+    "reading": "かみや",
+    "catchphrase": "",
+    "themeColor": "#E88CA0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "3年・赤タイ 3-A"
+      },
+      {
+        "label": "属性",
+        "value": "完全無欠アイドル・多重人格"
+      },
+      {
+        "label": "役職",
+        "value": "私立与羽根女子学園の生徒会長"
+      },
+      {
+        "label": "外見",
+        "value": "絹のように滑らかな黒髪と金糸雀色（金色）の瞳"
+      },
+      {
+        "label": "活動",
+        "value": "アイドルのほか、バラエティ番組、ニュース番組のコメンテーター、ドラマ・映画の主演など幅広く活動している"
+      }
+    ],
+    "sampleLines": [
+      "ヨハネへようこそ、ゆうり。私は神谷るき。この学園の生徒会長だ",
+      "みんなー！与羽根学園へようこそー！！生徒会長の、神谷るきだよー！！"
+    ],
+    "sortOrder": 60
+  },
+  {
+    "id": 62,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "渡海れん",
+    "reading": "とかい",
+    "catchphrase": "",
+    "themeColor": "#E8A15C",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "3年・赤タイ 3-A"
+      },
+      {
+        "label": "属性",
+        "value": "イケメン女子"
+      },
+      {
+        "label": "外見",
+        "value": "セミロングの黒髪に丸眼鏡、ターコイズ色の瞳"
+      }
+    ],
+    "sampleLines": [
+      "なんだ、入学もしていないのに学校に来たの？……私は渡海れん、三年よ",
+      "…………『黒髪の魔女』には、気をつけなさい"
+    ],
+    "sortOrder": 61
+  },
+  {
+    "id": 63,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "多根すみれ",
+    "reading": "たね",
+    "catchphrase": "",
+    "themeColor": "#7FB3D9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "3年・赤タイ 3-B"
+      },
+      {
+        "label": "属性",
+        "value": "日本人形"
+      },
+      {
+        "label": "所属",
+        "value": "園芸部"
+      },
+      {
+        "label": "特徴（本文）",
+        "value": "花を食べる。学園の花のことには一番詳しいと自称し、温室のトリカブト等について説明した"
+      }
+    ],
+    "sampleLines": [
+      "トリカブトさんは、とっても綺麗な紫色のお花ですぅ。でもとっても怖い毒を含んでいるので、食べると嘔吐や下痢、呼吸困難を引き起こし、最悪の場合は死に至りますぅ。ふふ、こわぁいですねぇ",
+      "はぁい、この学園のお花の事は私が一番知っていますのでぇ。"
+    ],
+    "sortOrder": 62
+  },
+  {
+    "id": 64,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "世那うらら",
+    "reading": "せな",
+    "catchphrase": "",
+    "themeColor": "#CC6C76",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "3年・赤タイ 3-B"
+      },
+      {
+        "label": "属性",
+        "value": "裁判長"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 63
+  },
+  {
+    "id": 65,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "葉流ひかる",
+    "reading": "はる",
+    "catchphrase": "",
+    "themeColor": "#7FB069",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "3年・赤タイ 3-B"
+      },
+      {
+        "label": "属性",
+        "value": "ヒーロー"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 64
+  },
+  {
+    "id": 66,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "比夢すずり",
+    "reading": "ひむ",
+    "catchphrase": "",
+    "themeColor": "#9B7ED9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "3年・赤タイ 3-B"
+      },
+      {
+        "label": "属性",
+        "value": "ドジっ子"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 65
+  },
+  {
+    "id": 67,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "月むくろ",
+    "reading": "るな",
+    "catchphrase": "",
+    "themeColor": "#5FA8A0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "3年・赤タイ 3-B"
+      },
+      {
+        "label": "属性",
+        "value": "厨二病"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 66
+  },
+  {
+    "id": 68,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "四天える",
+    "reading": "してん",
+    "catchphrase": "",
+    "themeColor": "#D98E6A",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "学年・クラス",
+        "value": "所属不明（？？？）"
+      },
+      {
+        "label": "属性",
+        "value": "天使・科学者"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 67
+  },
+  {
+    "id": 69,
+    "workId": 5,
+    "workTitle": "闇黒に告ぐ",
+    "name": "似狩ゆゆ",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 68
+  },
+  {
+    "id": 70,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "花牟礼観依",
+    "reading": "はなむれ・みより",
+    "catchphrase": "",
+    "themeColor": "#b10060",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "男"
+      },
+      {
+        "label": "身長",
+        "value": "170cm"
+      },
+      {
+        "label": "年齢",
+        "value": "16"
+      },
+      {
+        "label": "誕生日",
+        "value": "4/9"
+      },
+      {
+        "label": "趣味",
+        "value": "テレビゲーム"
+      },
+      {
+        "label": "特技",
+        "value": "料理、配膳"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "天津チャーハン"
+      },
+      {
+        "label": "特徴",
+        "value": "偽名は花無冷海。実はいい所のお坊ちゃん"
+      },
+      {
+        "label": "好きな人",
+        "value": "志桜"
+      },
+      {
+        "label": "外見",
+        "value": "赤髪"
+      },
+      {
+        "label": "関係",
+        "value": "徐浩然の店で接客をし、浩然を「先生」と呼ぶ"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      }
+    ],
+    "sampleLines": [
+      "いらっしゃい！1名様ですか！",
+      "ふーん？わかった、呼んでくる！おーい、先生！先生にお客さんだぜー！"
+    ],
+    "sortOrder": 69
+  },
+  {
+    "id": 71,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "徐浩然",
+    "reading": "しゅ・はおらん",
+    "catchphrase": "",
+    "themeColor": "#E88CA0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "192cm"
+      },
+      {
+        "label": "年齢",
+        "value": "不詳"
+      },
+      {
+        "label": "特徴",
+        "value": "裏路地で小さな雑貨屋を営む。観依が小さい頃から面倒を見ている"
+      },
+      {
+        "label": "外見",
+        "value": "長い黒髪（内側にグリーンのインナーカラー）、赤い瞳と赤いアイライン。チャイナ服のような装い"
+      },
+      {
+        "label": "呼称",
+        "value": "店では「店長」「先生」と呼ばれている"
+      }
+    ],
+    "sampleLines": [
+      "――その手、離してあげなよ",
+      "危ないよ、ここから先は君みたいな女の子が入ってこれる場所じゃあない"
+    ],
+    "sortOrder": 70
+  },
+  {
+    "id": 72,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "徐悠然",
+    "reading": "しゅ・ようらん",
+    "catchphrase": "",
+    "themeColor": "#E8A15C",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "152cm"
+      },
+      {
+        "label": "年齢",
+        "value": "18歳"
+      },
+      {
+        "label": "関係",
+        "value": "浩然の親戚"
+      },
+      {
+        "label": "特徴",
+        "value": "子供扱いされるのが嫌いで霊迦を煙たがっている"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 71
+  },
+  {
+    "id": 73,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "遊佐志桜",
+    "reading": "ゆうさ・しお",
+    "catchphrase": "",
+    "themeColor": "#7FB3D9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "164cm（シークレットブーツ込み）"
+      },
+      {
+        "label": "特徴",
+        "value": "組織内では悠志と名乗る。ハオランを崇拝している"
+      },
+      {
+        "label": "学校",
+        "value": "北川高校の生徒（有名な私立高）"
+      },
+      {
+        "label": "本編での経過",
+        "value": "路地裏で徐浩然に助けられ、翌日、仮病で早退して髪を短く切り、浩然の店を訪ねた"
+      }
+    ],
+    "sampleLines": [
+      "あ、あの……ありがとう、ござい……",
+      "本当ですか！？あの、会いたい、んですけど……"
+    ],
+    "sortOrder": 72
+  },
+  {
+    "id": 74,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "鳳霊迦",
+    "reading": "おおとり・れいか",
+    "catchphrase": "",
+    "themeColor": "#CC6C76",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "166cm"
+      },
+      {
+        "label": "年齢",
+        "value": "20歳"
+      },
+      {
+        "label": "特徴",
+        "value": "喫煙者。大雑把な性格で悠然を可愛がっている"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 73
+  },
+  {
+    "id": 75,
+    "workId": 6,
+    "workTitle": "RELIANSE",
+    "name": "鳳凌羽",
+    "reading": "おおとり・りょう",
+    "catchphrase": "",
+    "themeColor": "#7FB069",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "身長",
+        "value": "175cm"
+      },
+      {
+        "label": "年齢",
+        "value": "16歳"
+      },
+      {
+        "label": "関係",
+        "value": "霊迦の弟"
+      },
+      {
+        "label": "特徴",
+        "value": "任務の時は女性の格好をする"
+      },
+      {
+        "label": "好きな人",
+        "value": "志桜"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 74
+  },
+  {
+    "id": 76,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "アウランティウム",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#9B7ED9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "愛称",
+        "value": "アウラ"
+      },
+      {
+        "label": "所属・役職",
+        "value": "国の治安維持組織『ゼノ・ミーレス』の『ペッカートル』リーダー"
+      },
+      {
+        "label": "役割",
+        "value": "犯罪者や違反者を捕えて罰を与えたり、国全体の警護を行う力の役目"
+      },
+      {
+        "label": "好きな人",
+        "value": "グラウカ"
+      },
+      {
+        "label": "性格",
+        "value": "意地っ張りで傲慢な面があり、グラウカの前では素直になれない"
+      }
+    ],
+    "sampleLines": [
+      "僕がリーダーなんですから、当然ですよね？",
+      "なっ……話題を出したのは貴女の方なのに……！？"
+    ],
+    "sortOrder": 75
+  },
+  {
+    "id": 77,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "レウス",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#5FA8A0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性格",
+        "value": "虫も花も潰せないほど穏やかで優しく、戦闘には不向き"
+      },
+      {
+        "label": "所属",
+        "value": "『ゼノ・ミーレス』の『ペッカートル』"
+      },
+      {
+        "label": "特徴",
+        "value": "圧倒的な力強さとよく切れる頭を持ち、指揮的な役割をしている"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 76
+  },
+  {
+    "id": 78,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "グラウカ",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#D98E6A",
+    "iconFile": "images/3371f658-1798189929924-4z9cx8m.png",
+    "mainImageFile": "images/49ec13c6-1798189921217-ce42eyp.png",
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "所属・役職",
+        "value": "国の治安維持組織『ゼノ・ミーレス』の『ウィルトゥス』リーダー"
+      },
+      {
+        "label": "役割",
+        "value": "法律や政策等で国を護る頭脳の役目"
+      },
+      {
+        "label": "外見",
+        "value": "金色の瞳"
+      },
+      {
+        "label": "関係",
+        "value": "アウランティウムとは相性が悪く、定期交流で互いの状況を報告し合っている"
+      }
+    ],
+    "sampleLines": [
+      "なぜ、私が貴方と話さなくてはいけないんですか",
+      "私は、貴方達と違って暇じゃないのよ"
+    ],
+    "sortOrder": 77
+  },
+  {
+    "id": 79,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "ヴィラ",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": "images/417d44a4-1798190078040-eix27s7.png",
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "特徴",
+        "value": "ロゼアに料理を時々教わっている"
+      },
+      {
+        "label": "関係",
+        "value": "ラヴィは一卵性の双子の兄で、容姿が全く同じ"
+      },
+      {
+        "label": "職業",
+        "value": "新米教師。子供たちに国の歴史を教えている"
+      },
+      {
+        "label": "上司",
+        "value": "ロゼア"
+      }
+    ],
+    "sampleLines": [
+      "兄さま！お仕事は……！？",
+      "もう、兄さまったら。教室内での飲食は禁止されていますのよ？"
+    ],
+    "sortOrder": 78
+  },
+  {
+    "id": 80,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "ラヴィ",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#C9A227",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "関係",
+        "value": "ヴィラの一卵性の双子の兄で、容姿が全く同じ"
+      },
+      {
+        "label": "同僚",
+        "value": "ロセウス、インカーナと同僚で仲が良い（組織名は本文で空欄）"
+      }
+    ],
+    "sampleLines": [
+      "ヴィラ、お疲れ様～",
+      "今日は非番なんだ～。ねえ、クッキー食べる？ロゼの作ったやつ何枚かもらってきたんだ～"
+    ],
+    "sortOrder": 79
+  },
+  {
+    "id": 81,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "ロセウス",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#E88CA0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "外見",
+        "value": "目元が見えないほど長く伸びたピンク色の髪。身長が高い"
+      },
+      {
+        "label": "同僚",
+        "value": "ラヴィ、インカーナと同僚で、ヴィラにも良くしている（組織名は本文で空欄）"
+      }
+    ],
+    "sampleLines": [
+      "あはっ、もぐもぐヴィラたんか～わいい！",
+      "本当、カーナは懲りないね……いつも痛い目見てるのに……"
+    ],
+    "sortOrder": 80
+  },
+  {
+    "id": 82,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "インカーナ",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#E8A15C",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "愛称",
+        "value": "カーナ"
+      },
+      {
+        "label": "外見",
+        "value": "銀色のサラサラな髪を二つ結びにし、ゴシックな服装と厚底ブーツ"
+      },
+      {
+        "label": "関係",
+        "value": "ロゼアを「ロゼ様」と慕っている"
+      },
+      {
+        "label": "同僚",
+        "value": "ラヴィ、ロセウスと同僚で、ヴィラにも良くしている（組織名は本文で空欄）"
+      }
+    ],
+    "sampleLines": [
+      "てか！ロゼ様のクッキーってもうないの！？私も食べたかったんだケド！",
+      "あれはね、愛情の裏返しなの！ロゼ様ったら私の顔を見るたび追いかけてくれるんだから！"
+    ],
+    "sortOrder": 81
+  },
+  {
+    "id": 83,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "アズレア",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#7FB3D9",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 82
+  },
+  {
+    "id": 84,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "サングィネア",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#CC6C76",
+    "iconFile": "images/4557d129-1798189870832-37gzuve.png",
+    "mainImageFile": "images/4e787371-1798189856820-mwbuvqf.png",
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 83
+  },
+  {
+    "id": 85,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "フリグラ",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#7FB069",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 84
+  },
+  {
+    "id": 86,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "西空千里",
+    "reading": "にしぞらちさと",
+    "catchphrase": "こんな力、いらなかったのに",
+    "themeColor": "#cbf0ff",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "158"
+      },
+      {
+        "label": "年齢",
+        "value": "16"
+      },
+      {
+        "label": "種族",
+        "value": "魔法少女"
+      },
+      {
+        "label": "誕生日",
+        "value": "10月21日"
+      },
+      {
+        "label": "趣味",
+        "value": "読書"
+      },
+      {
+        "label": "特技",
+        "value": "きれいな字を書くこと"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "カボチャグラタン"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 85
+  },
+  {
+    "id": 87,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "内田萌絵",
+    "reading": "うちだもえ",
+    "catchphrase": "千里は、私がいないとダメなのに…！",
+    "themeColor": "#f4a4c0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "152"
+      },
+      {
+        "label": "年齢",
+        "value": "16"
+      },
+      {
+        "label": "種族",
+        "value": "魔法少女"
+      },
+      {
+        "label": "誕生日",
+        "value": "5/28"
+      },
+      {
+        "label": "趣味",
+        "value": "映画鑑賞"
+      },
+      {
+        "label": "特技",
+        "value": "瞬間記憶能力"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "いちご"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 86
+  },
+  {
+    "id": 88,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "垣原姫乃",
+    "reading": "かきはらひめの",
+    "catchphrase": "ほらほら、暗い顔すんなって！",
+    "themeColor": "#864ffe",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "162"
+      },
+      {
+        "label": "年齢",
+        "value": "16"
+      },
+      {
+        "label": "種族",
+        "value": "魔法少女"
+      },
+      {
+        "label": "誕生日",
+        "value": "9/2"
+      },
+      {
+        "label": "趣味",
+        "value": "スポーツ観戦"
+      },
+      {
+        "label": "特技",
+        "value": "球技全般"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "唐揚げ"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 87
+  },
+  {
+    "id": 89,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "藤堂香織",
+    "reading": "とうどうかおり",
+    "catchphrase": "ちーちゃんも萌絵ちも大事な友達だから",
+    "themeColor": "#96d35f",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "168"
+      },
+      {
+        "label": "年齢",
+        "value": "16"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "誕生日",
+        "value": "1/25"
+      },
+      {
+        "label": "趣味",
+        "value": "絵画鑑賞"
+      },
+      {
+        "label": "特技",
+        "value": "楽譜を覚えること"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "ハンバーガー"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 88
+  },
+  {
+    "id": 90,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "要",
+    "reading": "かなめ",
+    "catchphrase": "私には、姫乃しかいないの",
+    "themeColor": "#ff4015",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 89
+  },
+  {
+    "id": 91,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "夢野未來",
+    "reading": "ゆめののぞみ",
+    "catchphrase": "聖ちゃん大好き！愛してるー！",
+    "themeColor": "#ffab01",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "160"
+      },
+      {
+        "label": "年齢",
+        "value": "16"
+      },
+      {
+        "label": "種族",
+        "value": "魔法少女"
+      },
+      {
+        "label": "誕生日",
+        "value": "6/18"
+      },
+      {
+        "label": "趣味",
+        "value": "ショッピング"
+      },
+      {
+        "label": "特技",
+        "value": "クレーンゲーム"
+      },
+      {
+        "label": "好きな食べ物",
+        "value": "パンケーキ"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 90
+  },
+  {
+    "id": 92,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "鏑木聖香",
+    "reading": "かぶらぎせいか",
+    "catchphrase": "全くもう、調子いいんだから……",
+    "themeColor": "#2c0977",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 91
+  },
+  {
+    "id": 93,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "オーレア",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "本編第一話で言及される。グラウカは、アウランティウムよりオーレアやレウスの方が『ペッカートル』のリーダーに相応しいと述べている。",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "男"
+      },
+      {
+        "label": "所属・役職",
+        "value": "国の治安維持組織『ゼノ・ミーレス』の『ペッカートル』切込隊長"
+      },
+      {
+        "label": "性格",
+        "value": "自分が興味を持ったこと以外には一切見向きしない。アウランティウム曰く面倒臭がり"
+      },
+      {
+        "label": "特徴",
+        "value": "天才的なセンスと運動神経を持つ"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 94,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "ロゼア",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#6C8CD5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "本編第二話で言及される。作ったクッキーはヴィラが食べ尽くすほど好評。インカーナ曰く、顔を見るたび追いかけてくれる。ラヴィはインカーナがロゼアに嫌われていて、また大けがすると心配している。稽古場にいることがある。",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女性"
+      },
+      {
+        "label": "特技",
+        "value": "料理。ヴィラたちによく夕食をふるまい、非番の日は調理室でお菓子を大量に作る。その実力はレストラン顔負けで、ヴィラに時々教えている"
+      },
+      {
+        "label": "愛称",
+        "value": "ロゼ"
+      },
+      {
+        "label": "所属・役職",
+        "value": "組織名は本文で空欄。特攻隊長で、ヴィラの上司"
+      },
+      {
+        "label": "特徴",
+        "value": "戦闘にかけては右に出るものがおらず、組織の強い支えとなっている"
+      },
+      {
+        "label": "関係",
+        "value": "インカーナから「ロゼ様」と慕われている"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 95,
+    "workId": 7,
+    "workTitle": "XENO/MILES",
+    "name": "アエネウス",
+    "reading": "",
+    "catchphrase": "",
+    "themeColor": "#011d57",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 96,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "永遠の魔女",
+    "reading": "とわのまじょ",
+    "catchphrase": "さあ、愛し合いましょう？",
+    "themeColor": "#474747",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 97,
+    "workId": 8,
+    "workTitle": "apile",
+    "name": "紅葉",
+    "reading": "もみじ",
+    "catchphrase": "私が、みんなを救うから",
+    "themeColor": "#ff6250",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 98,
+    "workId": 2,
+    "workTitle": "その頁に綴った想い",
+    "name": "本村若菜",
+    "reading": "もとむらわかな",
+    "catchphrase": "",
+    "themeColor": "#da5100",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "叶矢の姉。2年前から行方不明になっている。",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 99,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "十文字瑛",
+    "reading": "ともじあき",
+    "catchphrase": "",
+    "themeColor": "#5B9BC4",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "十文字家の長男で、雷迦の婚約者。雷迦の事は好きだが、満とのことを知っているので陰ながら応援している。弟の永が大好き",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "男"
+      },
+      {
+        "label": "年齢",
+        "value": "21"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "一人称",
+        "value": "僕"
+      },
+      {
+        "label": "外見",
+        "value": "右目が紺、左目が黄色のオッドアイ"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 100,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "十文字永",
+    "reading": "ともじえい",
+    "catchphrase": "",
+    "themeColor": "#5B9BC4",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "十文字家の次男。非常に大人しく、あまり感情を表に出さない。菜津とは友達。",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "男"
+      },
+      {
+        "label": "年齢",
+        "value": "14"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 101,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "二十里桜花",
+    "reading": "にそすりおうか",
+    "catchphrase": "はー、面倒じゃのう…",
+    "themeColor": "#f4a4c0",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "二十里家の長女。家柄主義で性格が悪い。",
+    "profile": [
+      {
+        "label": "性別",
+        "value": "女"
+      },
+      {
+        "label": "身長",
+        "value": "150"
+      },
+      {
+        "label": "年齢",
+        "value": "32"
+      },
+      {
+        "label": "種族",
+        "value": "人間"
+      },
+      {
+        "label": "口調",
+        "value": "「わし」「～じゃ」など古風な言い回し"
+      }
+    ],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 102,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "三十間",
+    "reading": "",
+    "catchphrase": "甘味がアタシを呼んでる……！",
+    "themeColor": "#ffb5af",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "三十間家の一人娘。アホの子",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 103,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "四十谷",
+    "reading": "あいたに",
+    "catchphrase": "",
+    "themeColor": "#cde8b5",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "四十谷家の長女。心優しいお姉さん",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 104,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "六十田",
+    "reading": "むそた",
+    "catchphrase": "",
+    "themeColor": "#5B9BC4",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "六十田家の三男。虫が好きな少年",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 999
+  },
+  {
+    "id": 105,
+    "workId": 3,
+    "workTitle": "小さな神様が見た夢",
+    "name": "八十島",
+    "reading": "やそじま",
+    "catchphrase": "",
+    "themeColor": "#74a7ff",
+    "iconFile": null,
+    "mainImageFile": null,
+    "gallery": [],
+    "basicProfile": "八十島家の次女。六十田家の三男が好き",
+    "profile": [],
+    "sampleLines": [],
+    "sortOrder": 999
+  }
+]

@@ -1,0 +1,155 @@
+# Pages CMS 設定ファイル
+# https://app.pagescms.org で GitHub リポジトリを開くと、この設定で編集画面が作られます。
+# 保存すると GitHub にコミットされ、GitHub Pages のサイトに自動で反映されます。
+
+media:
+  input: images
+  output: images
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: works
+    label: 作品
+    type: file
+    path: data/works.json
+    list: true
+    fields:
+      - { name: id, label: ID（変更しない）, type: number, required: true }
+      - { name: title, label: 作品タイトル, type: string, required: true }
+      - { name: description, label: 紹介文, type: text }
+      - { name: themeColor, label: テーマカラー, type: color }
+      - name: links
+        label: リンク
+        type: object
+        list: true
+        fields:
+          - { name: label, label: リンク名, type: string }
+          - { name: url, label: URL, type: string }
+      - { name: sortOrder, label: 並び順, type: number }
+
+  - name: characters
+    label: キャラクター
+    type: file
+    path: data/characters.json
+    list: true
+    fields:
+      - { name: id, label: ID（変更しない）, type: number, required: true }
+      - { name: workId, label: 作品ID, type: number, required: true }
+      - { name: workTitle, label: 作品名, type: string }
+      - { name: name, label: 名前, type: string, required: true }
+      - { name: reading, label: フリガナ, type: string }
+      - { name: catchphrase, label: キャッチフレーズ, type: string }
+      - { name: themeColor, label: イメージカラー, type: color }
+      - { name: iconFile, label: アイコン画像, type: image }
+      - { name: mainImageFile, label: 立ち絵画像, type: image }
+      - name: gallery
+        label: ギャラリー
+        type: object
+        list: true
+        fields:
+          - { name: file, label: 画像, type: image }
+          - { name: caption, label: キャプション, type: string }
+      - { name: basicProfile, label: 基本プロフィール文, type: text }
+      - name: profile
+        label: 細かなプロフィール項目
+        type: object
+        list: true
+        fields:
+          - { name: label, label: 項目名, type: string }
+          - { name: value, label: 内容, type: text }
+      - { name: sampleLines, label: サンプルセリフ, type: string, list: true }
+      - { name: sortOrder, label: 並び順, type: number }
+
+  - name: stories
+    label: お話
+    type: file
+    path: data/stories.json
+    list: true
+    fields:
+      - { name: id, label: ID（変更しない）, type: number, required: true }
+      - { name: workId, label: 作品ID, type: number, required: true }
+      - { name: workTitle, label: 作品名, type: string }
+      - name: kind
+        label: 区分
+        type: select
+        options:
+          values:
+            - { value: main, label: 本編 }
+            - { value: short, label: 短編 }
+      - { name: kindLabel, label: 区分の表示名, type: string }
+      - name: format
+        label: ジャンル
+        type: select
+        options:
+          values:
+            - { value: novel, label: 小説 }
+            - { value: manga, label: 漫画 }
+            - { value: setting, label: 設定 }
+      - { name: formatLabel, label: ジャンルの表示名, type: string }
+      - { name: title, label: タイトル, type: string, required: true }
+      - { name: synopsis, label: あらすじ, type: text }
+      - { name: body, label: 本文, type: text }
+      - { name: pageFiles, label: 漫画ページ画像, type: image, list: true }
+      - { name: parody, label: パロディ短編, type: boolean }
+      - name: badge
+        label: バッジ
+        type: select
+        options:
+          values:
+            - { value: "", label: なし }
+            - { value: パロ, label: パロ }
+            - { value: 設定, label: 設定 }
+      - { name: characterIds, label: 登場キャラID, type: number, list: true }
+      - name: characters
+        label: 登場キャラクター
+        type: object
+        list: true
+        fields:
+          - { name: id, label: キャラID, type: number }
+          - { name: name, label: 名前, type: string }
+      - { name: sortOrder, label: 並び順, type: number }
+
+  - name: couples
+    label: 公式カップリング
+    type: file
+    path: data/couples.json
+    list: true
+    fields:
+      - { name: id, label: ID（変更しない）, type: number, required: true }
+      - { name: workId, label: 作品ID, type: number, required: true }
+      - { name: workTitle, label: 作品名, type: string }
+      - { name: name, label: カップリング名, type: string, required: true }
+      - name: characters
+        label: 構成キャラクター（2人）
+        type: object
+        list: true
+        fields:
+          - { name: id, label: キャラID, type: number }
+          - { name: name, label: 名前, type: string }
+      - { name: sortOrder, label: 並び順, type: number }
+
+  - name: songs
+    label: イメージソング
+    type: file
+    path: data/songs.json
+    list: true
+    fields:
+      - { name: id, label: ID（変更しない）, type: number, required: true }
+      - name: targetType
+        label: 対象の種類
+        type: select
+        options:
+          values:
+            - { value: work, label: 作品 }
+            - { value: character, label: キャラクター }
+            - { value: couple, label: 公式カップリング }
+      - { name: targetId, label: 対象ID, type: number }
+      - { name: targetLabel, label: 対象名, type: string }
+      - { name: title, label: 曲名, type: string, required: true }
+      - { name: artist, label: 歌手名, type: string }
+      - { name: phrase, label: ワンフレーズ, type: string }
+      - { name: url, label: YouTubeリンク, type: string }
+      - { name: sortOrder, label: 並び順, type: number }
