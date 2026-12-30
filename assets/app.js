@@ -120,6 +120,7 @@ function fairRainWorks(){
     +item(6,'裏社会に魅入られた少女と、神の子')
     +item(7,'魔法が禁止された世界で、<br>魔力と科学の歴史を巡る物語')
     +'</div></div>'
+    +(works.filter(function(w){return [1,2,3,4,5,6,7,8].indexOf(w.id)<0;}).length?'<div class="fr-center">'+works.filter(function(w){return [1,2,3,4,5,6,7,8].indexOf(w.id)<0;}).map(function(w){return item(w.id,'');}).join('')+'</div>':'')
     +'<div class="fr-note"><p>特別なケースを除いて、両方の世界を行き来することは不可能である。<br>'
     +'また、世界の中の魔力が増幅すると日常が崩壊してしまい、<br>魔力そのものが無くなると世界が機能しなくなってしまう。<br>'
     +'その為、魔力を抑え込む役割の「神様」と<br>魔力を一定量放出し続ける「魔女」が<br>それぞれ世界に存在していなくてはならない。<br>'
