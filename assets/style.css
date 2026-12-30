@@ -380,3 +380,7 @@ footer .ttl .blu{color:var(--sky-deep);font-style:italic}
 .fr-work:hover .fr-title{color:var(--sky-deep)}
 .fr-note{margin-top:34px;line-height:2.1;font-size:.95rem}
 @media(max-width:640px){.logo-slot{min-height:100px}.kv-slot{min-height:52svh}.wi-box{padding:26px 14px;font-size:.9rem}.fr-col,.fr-head>div{padding-left:8px;padding-right:8px}.fr-desc{font-size:.82rem}}
+.sns-links{display:flex;justify-content:center;gap:22px;padding:10px 0 46px}
+.sns-links a{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--ink);background:var(--card)}
+.sns-links svg{width:21px;height:21px;fill:currentColor}
+.sns-links a:hover{color:var(--sky-deep);border-color:var(--sky-deep)}

@@ -143,6 +143,11 @@ function viewHome(){
     +'<p>追放された少女達が作り上げた世界、その名は『Rain』<br>特殊な能力を持った人類が争いを繰り返す、残酷な世界</p>'
     +'</div></section>'
     +fairRainWorks()
+    +'<div class="sns-links">'
+    +'<a href="https://x.com/mikurusosaku" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20z"/></svg></a>'
+    +'<a href="https://www.instagram.com/_mmmao_bear" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>'
+    +'<a href="https://www.pixiv.net/users/3008376" target="_blank" rel="noopener" aria-label="pixiv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm3.2 6.2c1.9 0 3.1 1.1 3.1 2.9 0 1.9-1.3 3-3.2 3h-1.6v3.4h-2.3V8.2h4zm-.2 4.2c.7 0 1-.5 1-1.3s-.4-1.2-1-1.2h-1.5v2.5H15z"/></svg></a>'
+    +'</div>'
     +'</div>';
 }
 function viewWorks(){
