@@ -17,7 +17,7 @@ content:
     path: data/works.json
     list: true
     fields:
-      - { name: id, label: ID（変更しない）, type: number, required: true }
+      - { name: id, label: ID（既存は変更しない／新規は一番大きいID+1）, type: number, required: true }
       - { name: title, label: 作品タイトル, type: string, required: true }
       - { name: description, label: 紹介文, type: text }
       - { name: themeColor, label: テーマカラー, type: color }
@@ -36,8 +36,8 @@ content:
     path: data/characters.json
     list: true
     fields:
-      - { name: id, label: ID（変更しない）, type: number, required: true }
-      - { name: workId, label: 作品ID, type: number, required: true }
+      - { name: id, label: ID（既存は変更しない／新規は一番大きいID+1）, type: number, required: true }
+      - { name: workId, label: 作品ID（1=UNELESS HERO 2=その頁 3=小さな神様 4=桐島 5=闇黒 6=RELIANSE 7=XENO/MILES 8=apile）, type: number, required: true }
       - { name: workTitle, label: 作品名, type: string }
       - { name: name, label: 名前, type: string, required: true }
       - { name: reading, label: フリガナ, type: string }
@@ -69,8 +69,8 @@ content:
     path: data/stories.json
     list: true
     fields:
-      - { name: id, label: ID（変更しない）, type: number, required: true }
-      - { name: workId, label: 作品ID, type: number, required: true }
+      - { name: id, label: ID（既存は変更しない／新規は一番大きいID+1）, type: number, required: true }
+      - { name: workId, label: 作品ID（1=UNELESS HERO 2=その頁 3=小さな神様 4=桐島 5=闇黒 6=RELIANSE 7=XENO/MILES 8=apile）, type: number, required: true }
       - { name: workTitle, label: 作品名, type: string }
       - name: kind
         label: 区分
@@ -113,13 +113,13 @@ content:
       - { name: sortOrder, label: 並び順, type: number }
 
   - name: couples
-    label: 公式カップリング
+    label: カップリング
     type: file
     path: data/couples.json
     list: true
     fields:
-      - { name: id, label: ID（変更しない）, type: number, required: true }
-      - { name: workId, label: 作品ID, type: number, required: true }
+      - { name: id, label: ID（既存は変更しない／新規は一番大きいID+1）, type: number, required: true }
+      - { name: workId, label: 作品ID（1=UNELESS HERO 2=その頁 3=小さな神様 4=桐島 5=闇黒 6=RELIANSE 7=XENO/MILES 8=apile）, type: number, required: true }
       - { name: workTitle, label: 作品名, type: string }
       - { name: name, label: カップリング名, type: string, required: true }
       - name: characters
@@ -137,7 +137,7 @@ content:
     path: data/songs.json
     list: true
     fields:
-      - { name: id, label: ID（変更しない）, type: number, required: true }
+      - { name: id, label: ID（既存は変更しない／新規は一番大きいID+1）, type: number, required: true }
       - name: targetType
         label: 対象の種類
         type: select
@@ -145,7 +145,7 @@ content:
           values:
             - { value: work, label: 作品 }
             - { value: character, label: キャラクター }
-            - { value: couple, label: 公式カップリング }
+            - { value: couple, label: カップリング }
       - { name: targetId, label: 対象ID, type: number }
       - { name: targetLabel, label: 対象名, type: string }
       - { name: title, label: 曲名, type: string, required: true }

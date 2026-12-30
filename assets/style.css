@@ -384,3 +384,4 @@ footer .ttl .blu{color:var(--sky-deep);font-style:italic}
 .sns-links a{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--ink);background:var(--card)}
 .sns-links svg{width:21px;height:21px;fill:currentColor}
 .sns-links a:hover{color:var(--sky-deep);border-color:var(--sky-deep)}
+.edit-link{display:inline-block;margin-top:10px;font-size:.78rem;color:var(--sub);text-decoration:underline}
