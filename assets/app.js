@@ -124,7 +124,7 @@ function fairRainWorks(){
     +'また、世界の中の魔力が増幅すると日常が崩壊してしまい、<br>魔力そのものが無くなると世界が機能しなくなってしまう。<br>'
     +'その為、魔力を抑え込む役割の「神様」と<br>魔力を一定量放出し続ける「魔女」が<br>それぞれ世界に存在していなくてはならない。<br>'
     +'「神様」は概念として存在し、「魔女」は人間になり済まして現世で暮らしている</p>'
-    +'<p class="fr-sign">mikuru　@fuco_konbugod</p></div></section>';
+    +'</div></section>';
 }
 function viewHome(){
   return '<div class="top-visual"><div class="logo-slot" aria-label="ロゴ（準備中）"></div>'
@@ -141,7 +141,7 @@ function viewHome(){
     +'<p>神様は最期に少しだけ残っていた力で、魔女になった少女全員を世界から追放しました。</p>'
     +'<p>神様が守ろうとした世界、その名は『Fair』<br>不思議な力が少しだけ残る、平和主義者で溢れた退屈な世界</p>'
     +'<p>追放された少女達が作り上げた世界、その名は『Rain』<br>特殊な能力を持った人類が争いを繰り返す、残酷な世界</p>'
-    +'</div><p class="wi-sign">mikuru　@fuco_konbugod</p></section>'
+    +'</div></section>'
     +fairRainWorks()
     +'</div>';
 }
@@ -193,7 +193,7 @@ function viewWork(w){
     +'<div class="chars">'+wc.map(charCard).join('')+'</div></section>';
   if(ws.length) html+='<section>'+secHead('STORY','お話')
     +'<div class="story-list">'+ws.map(storyRow).join('')+'</div></section>';
-  if(wcp.length) html+='<section>'+secHead('COUPLE','公式カップリング')
+  if(wcp.length) html+='<section>'+secHead('COUPLE','カップリング')
     +'<div class="couple-grid">'+wcp.map(coupleCard).join('')+'</div></section>';
   if(wsg.length) html+='<section>'+secHead('MUSIC','作品のイメージソング')
     +'<div class="song-list">'+wsg.map(songRow).join('')+'</div></section>';
@@ -234,7 +234,7 @@ function viewChar(c){
       +'</div></section>';
   }
   if(myCouples.length){
-    html+='<section>'+secHead('COUPLES','公式カップリング')
+    html+='<section>'+secHead('COUPLES','カップリング')
       +'<div class="couple-grid">'+myCouples.map(coupleCard).join('')+'</div></section>';
   }
   if(mySongs.length){
@@ -316,7 +316,7 @@ function viewStory(s){
   return html;
 }
 function viewCouples(){
-  var html='<div class="wrap"><section>'+secHead('COUPLE','公式カップリング');
+  var html='<div class="wrap"><section>'+secHead('COUPLE','カップリング');
   works.forEach(function(w){
     var list=couples.filter(function(cp){return cp.workId===w.id;});
     if(!list.length)return;
@@ -346,7 +346,7 @@ function renderSongResults(){
 
 /* ---------- router ---------- */
 var NAV=[['#/','TOP','トップ'],['#/works','WORKS','作品'],['#/chars','CHARACTER','キャラクター'],
-  ['#/stories','STORY','お話'],['#/couples','COUPLE','カップリング'],['#/songs','MUSIC','イメージソング']];
+  ['#/stories','STORY','お話']];
 function renderNav(active){
   document.getElementById('nav').innerHTML='<a class="brand" href="#/">Foresta <span class="blu">Blu</span><span class="dot">.</span></a>'
     +NAV.slice(1).map(function(n){
