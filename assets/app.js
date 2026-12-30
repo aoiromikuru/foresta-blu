@@ -101,50 +101,52 @@ function worldCard(w,i){
     +'<span class="foot"><span class="faces">'+faces+'</span>'
     +'<span class="enter">この世界へ ›</span></span></a>';
 }
+function fairRainWorks(){
+  function item(id,desc){
+    var w=workById[id]; if(!w) return '';
+    return '<a class="fr-work" href="#/work/'+w.id+'"><span class="fr-title">'+esc(w.title)+'</span><span class="fr-desc">'+desc+'</span></a>';
+  }
+  return '<section class="fairrain"><h2>『Fair』と『Rain』について</h2>'
+    +'<div class="fr-head"><div><h3>『Fair』</h3><p>平凡で退屈な日常<br>少しだけ不思議な何かが残っている</p></div>'
+    +'<div><h3>『Rein』</h3><p>刺激的で残酷な非日常<br>皆が当たり前に能力を持っている</p></div></div>'
+    +'<div class="fr-center">'+item(3,'大正時代を舞台にした、妖と人間のお話')+'</div>'
+    +'<div class="fr-cols"><div class="fr-col">'
+    +item(2,'差がテーマのシリアスBL')
+    +item(4,'とある四兄弟と隣人達のほのぼのBL')
+    +item(5,'お嬢様学園が舞台の百合ミステリー')
+    +'</div><div class="fr-col">'
+    +item(1,'異世界転移した平凡な少女の<br>冒険ファンタジー')
+    +item(8,'追放された魔法少女達の物語')
+    +item(6,'裏社会に魅入られた少女と、神の子')
+    +item(7,'魔法が禁止された世界で、<br>魔力と科学の歴史を巡る物語')
+    +'</div></div>'
+    +'<div class="fr-note"><p>特別なケースを除いて、両方の世界を行き来することは不可能である。<br>'
+    +'また、世界の中の魔力が増幅すると日常が崩壊してしまい、<br>魔力そのものが無くなると世界が機能しなくなってしまう。<br>'
+    +'その為、魔力を抑え込む役割の「神様」と<br>魔力を一定量放出し続ける「魔女」が<br>それぞれ世界に存在していなくてはならない。<br>'
+    +'「神様」は概念として存在し、「魔女」は人間になり済まして現世で暮らしている</p>'
+    +'<p class="fr-sign">mikuru　@fuco_konbugod</p></div></section>';
+}
 function viewHome(){
-  var castNames=[['本村若菜',90],['星月悠斗',77],['グラウカ',83]];
-  var cast=castNames.map(function(nm){
-    var c=chars.filter(function(x){return x.name===nm[0]&&x.mainImageFile;})[0];
-    if(!c) return '';
-    return '<a href="#/char/'+c.id+'" aria-label="'+esc(c.name)+'（'+esc(c.workTitle)+'）" style="height:'+nm[1]+'%">'
-      +'<img src="'+esc(c.mainImageFile)+'" alt="'+esc(c.name)+'">'
-      +'<span class="nm">'+esc(c.name)+'</span></a>';
-  }).join('');
-  var featured=chars.filter(function(c){return c.catchphrase&&(c.iconFile||c.mainImageFile);}).slice(0,8);
-  var recentStories=stories.slice(-6).reverse();
-  return '<div class="kv"><div class="wrap">'
-    +'<div class="kv-copy"><span class="catch-v">蒼い森の向こうで、物語が待っている。</span>'
-    +'<h1>Foresta <span class="blu">Blu</span></h1>'
-    +'<p class="subtitle">蒼色の庭</p>'
-    +'<p class="world">異世界を逃げ続ける少女。図書室で出会った少年たち。妖の見える青年と、小さな神様。家族の食卓。華やかな学園の裏側。路地の奥の店。魔法を禁じられた国。魔女病にかかった魔法少女たち。<br>八つの世界で、それぞれの物語が息づいている。</p>'
-    +'<div class="kv-menu">'
-    +'<a class="main" href="#/works"><span class="en">WORKS</span><span class="jp">作品</span></a>'
-    +'<a href="#/chars"><span class="en">CHARACTER</span><span class="jp">キャラクター</span></a>'
-    +'<a href="#/stories"><span class="en">STORY</span><span class="jp">お話</span></a>'
-    +'</div></div>'
-    +'<div class="kv-cast">'+cast+'</div>'
-    +'</div></div>'
-    +'<div class="intro"><span class="en">INTRODUCTION</span><h2>蒼色の庭へ、ようこそ</h2>'
-    +'<p>Foresta Blu ― 蒼色の庭。<br>ここは、八つの物語が集まる場所です。</p>'
-    +'<p>舞台も、時代も、生き方も違う彼らが、それぞれの世界で笑って、悩んで、誰かと出会っていく。英雄になれない少女も、平凡な日常を守る家族も、居場所を探す少年も――みんな、この庭の住人です。</p>'
-    +'<p>気になる扉を開いてみてください。その先で、きっと誰かが待っています。</p>'
-    +'<div class="rule"></div></div>'
-    +'<div class="wrap">'
-    +'<section>'+secHead('WORKS','作品')
-    +'<div class="world-grid">'+works.map(worldCard).join('')+'</div></section>'
-    +'<section>'+secHead('CHARACTER','キャラクター','#/chars','全員を見る')
-    +'<div class="chars">'+featured.map(charCard).join('')+'</div></section>'
-    +'<section>'+secHead('STORY','お話','#/stories','すべて読む')
-    +'<div class="story-list">'+recentStories.map(storyRow).join('')+'</div></section>'
-    +'<section><div class="menu-tiles">'
-    +'<a class="menu-tile" href="#/couples"><span class="en">COUPLE</span><span class="jp">公式カップリング</span><span class="go">見る ›</span></a>'
-    +'<a class="menu-tile" href="#/songs"><span class="en">MUSIC</span><span class="jp">イメージソング</span><span class="go">聴く ›</span></a>'
-    +'</div></section>'
+  return '<div class="top-visual"><div class="logo-slot" aria-label="ロゴ（準備中）"></div>'
+    +'<div class="kv-slot" aria-label="キービジュアルイラスト（準備中）"></div></div>'
+    +'<div class="wrap"><section class="world-intro">'
+    +'<p class="wi-lead">『Fair』と『Rain』の二つの世界から成る『Fairain』<br>その中で紡がれる少年少女達の物語<br>それが『Foresta Blu』です。</p>'
+    +'<div class="wi-box">'
+    +'<p>むかしむかし、『大正』と呼ばれたその時代<br>森の奥の小さな神社に祭られていた神様がいました<br>大した力もない神様は、その土地に住む人間や妖怪達と仲良く暮らしていました</p>'
+    +'<p>時は経ち、『平成』と名の付けられた時代が始まったばかりの頃<br>世間では奇妙な病気が流行り始めました</p>'
+    +'<p class="wi-key">『魔女病』</p>'
+    +'<p>それは若い少女に破壊の力を与えてしまう病気<br>その病にかかった少女は『魔法少女』と呼ばれ、与えられた能力で好き勝手に暴れました</p>'
+    +'<p>そして患者の中に一人、『神』に等しい能力を持った少女が現れてしまいました。</p>'
+    +'<p>小さな神様は、その少女による世界の崩壊を恐れました<br>かつて友人や愛しい人と過ごした世界を、守り続けたい。</p>'
+    +'<p>神様は最期に少しだけ残っていた力で、魔女になった少女全員を世界から追放しました。</p>'
+    +'<p>神様が守ろうとした世界、その名は『Fair』<br>不思議な力が少しだけ残る、平和主義者で溢れた退屈な世界</p>'
+    +'<p>追放された少女達が作り上げた世界、その名は『Rain』<br>特殊な能力を持った人類が争いを繰り返す、残酷な世界</p>'
+    +'</div><p class="wi-sign">mikuru　@fuco_konbugod</p></section>'
+    +fairRainWorks()
     +'</div>';
 }
 function viewWorks(){
-  return '<div class="wrap"><section>'+secHead('WORKS','作品')
-    +'<div class="world-grid">'+works.map(worldCard).join('')+'</div></section></div>';
+  return '<div class="wrap">'+fairRainWorks()+'</div>';
 }
 var charFilter={q:'',work:0};
 function viewChars(){
