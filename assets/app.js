@@ -197,6 +197,11 @@ function viewWork(w){
     +'</div>'
     +'<section>'+secHead('CHARACTER','登場人物')
     +'<div class="chars">'+wc.map(charCard).join('')+'</div></section>';
+  if(w.gallery&&w.gallery.length) html+='<section>'+secHead('GALLERY','ギャラリー')+'<div class="gallery">'
+    +w.gallery.map(function(g){var f=typeof g==='string'?g:g.file;var cap=typeof g==='string'?'':(g.caption||'');
+      return '<figure><img src="'+esc(f)+'" alt="'+esc(w.title)+'" loading="lazy">'
+      +(cap?'<figcaption>'+esc(cap)+'</figcaption>':'')+'</figure>';}).join('')
+    +'</div></section>';
   if(ws.length) html+='<section>'+secHead('STORY','お話')
     +'<div class="story-list">'+ws.map(storyRow).join('')+'</div></section>';
   if(wcp.length) html+='<section>'+secHead('COUPLE','カップリング')

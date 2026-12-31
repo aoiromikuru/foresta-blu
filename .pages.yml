@@ -28,6 +28,13 @@ content:
         fields:
           - { name: label, label: リンク名, type: string }
           - { name: url, label: URL, type: string }
+      - name: gallery
+        label: ギャラリー
+        type: object
+        list: true
+        fields:
+          - { name: file, label: 画像, type: image }
+          - { name: caption, label: キャプション, type: string }
       - { name: sortOrder, label: 並び順, type: number }
 
   - name: characters
