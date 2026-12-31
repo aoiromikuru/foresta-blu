@@ -385,3 +385,32 @@ footer .ttl .blu{color:var(--sky-deep);font-style:italic}
 .sns-links svg{width:21px;height:21px;fill:currentColor}
 .sns-links a:hover{color:var(--sky-deep);border-color:var(--sky-deep)}
 .edit-link{display:inline-block;margin-top:10px;font-size:.78rem;color:var(--sub);text-decoration:underline}
+
+/* ---------- text works / grouped lists ---------- */
+.work-text-list{display:flex;flex-direction:column;gap:0}
+.work-text{padding:22px 4px;border-bottom:1px solid var(--line)}
+.work-text h3{font-family:'Shippori Mincho',serif;font-size:1.35rem;margin:0 0 8px;color:var(--wc,var(--sky-deep))}
+.work-text p{margin:0 0 12px;line-height:1.9;color:var(--ink)}
+.work-links{display:flex;flex-wrap:wrap;gap:8px}
+.work-links a{border:1px solid var(--wc,var(--line));color:var(--wc,var(--sky-deep));border-radius:999px;padding:5px 14px;font-size:.85rem;font-weight:700;text-decoration:none}
+.work-frame{border:1px solid var(--line);border-top:3px solid var(--wc,var(--sky));border-radius:16px;padding:16px;margin:18px 0;background:var(--card)}
+.work-frame>h3{font-family:'Shippori Mincho',serif;margin:0 0 14px;display:flex;justify-content:space-between;align-items:baseline}
+.work-frame>h3 a{color:var(--wc,var(--sky-deep));text-decoration:none}
+.work-frame>h3 span{font-size:.8rem;color:var(--sub)}
+.ep-numbers{display:flex;flex-wrap:wrap;gap:10px}
+.ep-numbers a{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:64px;padding:10px 8px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);font-weight:900;font-size:1.15rem}
+.ep-numbers a span{font-size:.68rem;font-weight:500;color:var(--sub);max-width:96px;text-align:center;line-height:1.4}
+.short-list{display:flex;flex-direction:column}
+.short-item{padding:12px 2px;border-bottom:1px solid var(--line)}
+.short-item:last-child{border-bottom:none}
+.short-item h4{margin:0 0 4px;font-size:1rem}
+.short-item h4 a{color:var(--ink);text-decoration:none}
+.short-item p{margin:0;color:var(--sub);font-size:.88rem;line-height:1.7}
+.appear-names{margin-top:4px;font-size:.8rem;color:var(--sub)}
+@media(max-width:640px){
+  .chars{grid-template-columns:repeat(3,1fr);gap:8px}
+  .char-card .body{padding:7px 8px 9px}
+  .char-card .name{font-size:.85rem}
+  .char-card .catch{display:none}
+  .work-frame{padding:12px}
+}

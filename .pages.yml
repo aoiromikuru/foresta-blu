@@ -35,7 +35,7 @@ content:
         fields:
           - { name: file, label: 画像, type: image }
           - { name: caption, label: キャプション, type: string }
-      - { name: sortOrder, label: 並び順, type: number }
+      - { name: sortOrder, label: 並び順（小さい順に表示。キャラの順番変更はここ）, type: number }
 
   - name: characters
     label: キャラクター
@@ -68,7 +68,7 @@ content:
           - { name: label, label: 項目名, type: string }
           - { name: value, label: 内容, type: text }
       - { name: sampleLines, label: サンプルセリフ, type: string, list: true }
-      - { name: sortOrder, label: 並び順, type: number }
+      - { name: sortOrder, label: 並び順（小さい順に表示。キャラの順番変更はここ）, type: number }
 
   - name: stories
     label: お話
@@ -117,7 +117,7 @@ content:
         fields:
           - { name: id, label: キャラID, type: number }
           - { name: name, label: 名前, type: string }
-      - { name: sortOrder, label: 並び順, type: number }
+      - { name: sortOrder, label: 並び順（小さい順に表示。キャラの順番変更はここ）, type: number }
 
   - name: couples
     label: カップリング
@@ -136,7 +136,7 @@ content:
         fields:
           - { name: id, label: キャラID, type: number }
           - { name: name, label: 名前, type: string }
-      - { name: sortOrder, label: 並び順, type: number }
+      - { name: sortOrder, label: 並び順（小さい順に表示。キャラの順番変更はここ）, type: number }
 
   - name: songs
     label: イメージソング
@@ -159,4 +159,4 @@ content:
       - { name: artist, label: 歌手名, type: string }
       - { name: phrase, label: ワンフレーズ, type: string }
       - { name: url, label: YouTubeリンク, type: string }
-      - { name: sortOrder, label: 並び順, type: number }
+      - { name: sortOrder, label: 並び順（小さい順に表示。キャラの順番変更はここ）, type: number }

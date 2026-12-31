@@ -25,7 +25,10 @@ var works = DATA.works, chars = DATA.characters, stories = DATA.stories,
 var workById = {}, charById = {}, storyById = {};
 works.forEach(function(w){ workById[w.id]=w; });
 var workIdx={}; works.forEach(function(w,i){ workIdx[w.id]=i; });
-chars.sort(function(a,b){ return workIdx[a.workId]-workIdx[b.workId]; });
+works.sort(function(a,b){return (a.sortOrder||0)-(b.sortOrder||0);});
+workIdx={}; works.forEach(function(w,i){ workIdx[w.id]=i; });
+chars.sort(function(a,b){ return workIdx[a.workId]-workIdx[b.workId] || (a.sortOrder||0)-(b.sortOrder||0); });
+stories.sort(function(a,b){ return workIdx[a.workId]-workIdx[b.workId] || (a.sortOrder||0)-(b.sortOrder||0); });
 chars.forEach(function(c,i){ c.no=i+1; charById[c.id]=c; });
 stories.forEach(function(s){ storyById[s.id]=s; });
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(m){
@@ -152,7 +155,16 @@ function viewHome(){
     +'</div>';
 }
 function viewWorks(){
-  return '<div class="wrap">'+luceOmbraWorks()+'</div>';
+  return '<div class="wrap"><section>'+secHead('WORKS','作品')
+  +'<div class="work-text-list">'+works.map(function(w){
+    var hasMain=stories.some(function(x){return x.workId===w.id&&x.kind==='main';});
+    return '<article class="work-text" style="--wc:'+esc(w.themeColor)+'"><h3>'+esc(w.title)+'</h3>'
+    +(w.description?'<p>'+esc(w.description)+'</p>':'')
+    +'<div class="work-links"><a href="#/chars?work='+w.id+'">キャラクター一覧</a>'
+    +(hasMain?'<a href="#/stories?work='+w.id+'&tab=main">本編を読む</a>':'')
+    +'<a href="#/stories?work='+w.id+'&tab=short">短編</a>'
+    +(w.links||[]).map(function(l){return '<a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a>';}).join('')
+    +'</div></article>';}).join('')+'</div></section></div>';
 }
 var charFilter={q:'',work:0};
 function viewChars(){
@@ -169,18 +181,23 @@ function viewChars(){
 }
 function renderCharResults(){
   var q=charFilter.q.trim().toLowerCase();
-  var list=chars.filter(function(c){
-    if(charFilter.work && c.workId!==charFilter.work) return false;
-    if(!q) return true;
-    var hay=(c.name+' '+c.reading+' '+c.catchphrase+' '+c.basicProfile+' '
-      +c.profile.map(function(p){return p.label+' '+p.value;}).join(' ')).toLowerCase();
-    return hay.indexOf(q)>=0;
+  var el=document.getElementById('charResults'); if(!el) return;
+  var html='', total=0;
+  works.forEach(function(w){
+    if(charFilter.work && w.id!==charFilter.work) return;
+    var list=chars.filter(function(c){
+      if(c.workId!==w.id) return false;
+      if(!q) return true;
+      var hay=(c.name+' '+c.reading+' '+c.catchphrase+' '+c.basicProfile+' '+c.profile.map(function(p){return p.label+' '+p.value;}).join(' ')).toLowerCase();
+      return hay.indexOf(q)>=0;
+    });
+    if(!list.length) return;
+    total+=list.length;
+    html+='<div class="work-frame" style="--wc:'+esc(w.themeColor)+'"><h3><a href="#/work/'+w.id+'">'+esc(w.title)+'</a><span>'+list.length+'人</span></h3>'
+      +'<div class="chars">'+list.map(charCard).join('')+'</div></div>';
   });
-  var el=document.getElementById('charResults');
-  if(!el) return;
-  el.innerHTML='<div class="result-count">'+list.length+'人</div>'
-    +(list.length?'<div class="chars">'+list.map(charCard).join('')+'</div>'
-      :'<div class="empty">見つかりませんでした。<br>別の言葉で探してみてください。</div>');
+  el.innerHTML='<div class="result-count">'+total+'人</div>'
+    +(total?html:'<div class="empty">見つかりませんでした。</div>');
 }
 function viewWork(w){
   var wc=chars.filter(function(c){return c.workId===w.id;});
@@ -262,37 +279,45 @@ function viewChar(c){
     +'</div></div>';
   return html;
 }
-var storyFilter={work:0,kind:'all'};
+var storyFilter={work:0,tab:'main'};
 function viewStories(){
   var chips='<button type="button" class="chip'+(storyFilter.work===0?' on':'')+'" data-swork="0">すべての作品</button>'
     +works.filter(function(w){return stories.some(function(s){return s.workId===w.id;});}).map(function(w){
       return '<button type="button" class="chip'+(storyFilter.work===w.id?' on':'')+'" data-swork="'+w.id+'">'+esc(w.title)+'</button>';
     }).join('');
-  var kinds=[['all','すべて'],['main','本編'],['short','短編'],['settei','設定'],['paro','パロ'],['manga','漫画']];
-  var kchips=kinds.map(function(k){
-    return '<button type="button" class="chip'+(storyFilter.kind===k[0]?' on':'')+'" data-skind="'+k[0]+'">'+k[1]+'</button>';
+  var tabs=[['main','本編'],['short','短編']].map(function(k){
+    return '<button type="button" class="chip tab'+(storyFilter.tab===k[0]?' on':'')+'" data-stab="'+k[0]+'">'+k[1]+'</button>';
   }).join('');
   return '<div class="wrap"><section>'+secHead('STORY','お話')
-    +'<div class="toolbar"><div class="chips" id="storyWorkChips" style="margin-top:0">'+chips+'</div>'
-    +'<div class="chips" id="storyKindChips">'+kchips+'</div></div>'
+    +'<div class="toolbar"><div class="chips" id="storyTabs" style="margin-top:0">'+tabs+'</div>'
+    +'<div class="chips" id="storyWorkChips">'+chips+'</div></div>'
     +'<div id="storyResults"></div></section></div>';
 }
 function renderStoryResults(){
-  var list=stories.filter(function(s){
-    if(storyFilter.work && s.workId!==storyFilter.work) return false;
-    var k=storyFilter.kind;
-    if(k==='main'&&s.kind!=='main')return false;
-    if(k==='short'&&s.kind!=='short')return false;
-    if(k==='settei'&&s.badge!=='設定')return false;
-    if(k==='paro'&&s.badge!=='パロ')return false;
-    if(k==='manga'&&s.format!=='manga')return false;
-    return true;
+  var el=document.getElementById('storyResults'); if(!el)return;
+  var html='', total=0;
+  works.forEach(function(w){
+    if(storyFilter.work && w.id!==storyFilter.work) return;
+    var list=stories.filter(function(s){return s.workId===w.id && s.kind===storyFilter.tab;});
+    if(!list.length) return;
+    total+=list.length;
+    html+='<div class="work-frame" style="--wc:'+esc(w.themeColor)+'"><h3><a href="#/work/'+w.id+'">'+esc(w.title)+'</a><span>'+list.length+'話</span></h3>';
+    if(storyFilter.tab==='main'){
+      html+='<div class="ep-numbers">'+list.map(function(s,i){
+        return '<a href="#/story/'+s.id+'" title="'+esc(s.title)+'">'+(i+1)+'<span>'+esc(s.title)+'</span></a>';
+      }).join('')+'</div>';
+    } else {
+      html+='<div class="short-list">'+list.map(function(s){
+        return '<article class="short-item"><h4><a href="#/story/'+s.id+'">'+badgeHTML(s)+esc(s.title)+'</a></h4>'
+        +(s.synopsis?'<p>'+esc(s.synopsis)+'</p>':'')
+        +(s.characters.length?'<div class="appear-names">登場：'+s.characters.map(function(x){return esc(x.name);}).join('、')+'</div>':'')
+        +'</article>';
+      }).join('')+'</div>';
+    }
+    html+='</div>';
   });
-  var el=document.getElementById('storyResults');
-  if(!el)return;
-  el.innerHTML='<div class="result-count">'+list.length+'話</div>'
-    +(list.length?'<div class="story-list">'+list.map(storyRow).join('')+'</div>'
-      :'<div class="empty">この条件のお話はありません。</div>');
+  el.innerHTML='<div class="result-count">'+total+'話</div>'
+    +(total?html:'<div class="empty">この条件のお話はありません。</div>');
 }
 function viewStory(s){
   var w=workById[s.workId];
@@ -366,6 +391,10 @@ function renderNav(active){
 }
 function route(){
   var hash=location.hash||'#/';
+  var qpos=hash.indexOf('?'); var query={};
+  if(qpos>=0){ hash.slice(qpos+1).split('&').forEach(function(kv){var p=kv.split('=');query[p[0]]=decodeURIComponent(p[1]||'');}); hash=hash.slice(0,qpos); }
+  if(query.work){ charFilter.work=+query.work; storyFilter.work=+query.work; }
+  if(query.tab) storyFilter.tab=query.tab;
   var parts=hash.replace(/^#\//,'').split('/');
   var app=document.getElementById('app');
   var active='#/';
@@ -401,10 +430,10 @@ function bindStories(){
     document.querySelectorAll('#storyWorkChips .chip').forEach(function(x){x.classList.toggle('on',x===b);});
     renderStoryResults();
   });
-  document.getElementById('storyKindChips').addEventListener('click',function(e){
-    var b=e.target.closest('[data-skind]'); if(!b)return;
-    storyFilter.kind=b.getAttribute('data-skind');
-    document.querySelectorAll('#storyKindChips .chip').forEach(function(x){x.classList.toggle('on',x===b);});
+  document.getElementById('storyTabs').addEventListener('click',function(e){
+    var b=e.target.closest('[data-stab]'); if(!b)return;
+    storyFilter.tab=b.getAttribute('data-stab');
+    document.querySelectorAll('#storyTabs .chip').forEach(function(x){x.classList.toggle('on',x===b);});
     renderStoryResults();
   });
 }
