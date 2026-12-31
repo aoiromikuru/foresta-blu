@@ -128,7 +128,7 @@ function luceOmbraWorks(){
     +'</div></section>';
 }
 function viewHome(){
-  return '<div class="top-visual"><div class="logo-slot" aria-label="ロゴ（準備中）"></div>'
+  return '<div class="top-visual"><div class="logo-slot"><img class="site-logo" src="images/logo-azzurra.png" alt="Azzurra"></div>'
     +'<div class="kv-slot" aria-label="キービジュアルイラスト（準備中）"></div></div>'
     +'<div class="wrap"><section class="world-intro">'
     +'<p class="wi-lead">『Luce』と『Ombra』の二つの世界から成る『Azzurra』<br>その中で紡がれる少年少女達の物語<br>それが『Azzurra』です。</p>'

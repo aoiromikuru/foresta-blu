@@ -357,7 +357,7 @@ footer .ttl .blu{color:var(--sky-deep);font-style:italic}
 
 /* ---------- top / Luce & Ombra ---------- */
 .top-visual{max-width:1120px;margin:0 auto;padding:28px 16px 8px}
-.logo-slot{min-height:150px}
+.logo-slot{text-align:center;padding:8px 0 18px}.site-logo{max-width:min(680px,92%);height:auto}
 .kv-slot{min-height:min(62svh,560px);border:1px dashed var(--line);border-radius:24px;background:var(--paper2)}
 .world-intro{max-width:860px;margin:0 auto;text-align:center;font-family:"Shippori Mincho",serif}
 .wi-lead{font-size:clamp(1.05rem,2.6vw,1.45rem);line-height:2.1;letter-spacing:.08em;margin:36px 0 28px}
@@ -379,7 +379,7 @@ footer .ttl .blu{color:var(--sky-deep);font-style:italic}
 .fr-desc{display:block;margin-top:6px;color:var(--sub);line-height:1.8;font-size:.92rem}
 .fr-work:hover .fr-title{color:var(--sky-deep)}
 .fr-note{margin-top:34px;line-height:2.1;font-size:.95rem}
-@media(max-width:640px){.logo-slot{min-height:100px}.kv-slot{min-height:52svh}.wi-box{padding:26px 14px;font-size:.9rem}.fr-col,.fr-head>div{padding-left:8px;padding-right:8px}.fr-desc{font-size:.82rem}}
+@media(max-width:640px){.site-logo{max-width:96%}.kv-slot{min-height:52svh}.wi-box{padding:26px 14px;font-size:.9rem}.fr-col,.fr-head>div{padding-left:8px;padding-right:8px}.fr-desc{font-size:.82rem}}
 .sns-links{display:flex;justify-content:center;gap:22px;padding:10px 0 46px}
 .sns-links a{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--ink);background:var(--card)}
 .sns-links svg{width:21px;height:21px;fill:currentColor}
