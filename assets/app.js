@@ -1,4 +1,4 @@
-/* Foresta Blu - data loader
+/* Azzurra - data loader
    data/*.json を読み込んでからアプリを起動します。
    Pages CMS で JSON を編集して保存すると、GitHub Pages に自動反映されます。 */
 var DATA = null;
@@ -101,14 +101,14 @@ function worldCard(w,i){
     +'<span class="foot"><span class="faces">'+faces+'</span>'
     +'<span class="enter">この世界へ ›</span></span></a>';
 }
-function fairRainWorks(){
+function luceOmbraWorks(){
   function item(id,desc){
     var w=workById[id]; if(!w) return '';
     return '<a class="fr-work" href="#/work/'+w.id+'"><span class="fr-title">'+esc(w.title)+'</span><span class="fr-desc">'+desc+'</span></a>';
   }
-  return '<section class="fairrain"><h2>『Fair』と『Rain』について</h2>'
-    +'<div class="fr-head"><div><h3>『Fair』</h3><p>平凡で退屈な日常<br>少しだけ不思議な何かが残っている</p></div>'
-    +'<div><h3>『Rein』</h3><p>刺激的で残酷な非日常<br>皆が当たり前に能力を持っている</p></div></div>'
+  return '<section class="fairrain"><h2>『Luce』と『Ombra』について</h2>'
+    +'<div class="fr-head"><div><h3>『Luce』</h3><p>平凡で退屈な日常<br>少しだけ不思議な何かが残っている</p></div>'
+    +'<div><h3>『Ombra』</h3><p>刺激的で残酷な非日常<br>皆が当たり前に能力を持っている</p></div></div>'
     +'<div class="fr-center">'+item(3,'大正時代を舞台にした、妖と人間のお話')+'</div>'
     +'<div class="fr-cols"><div class="fr-col">'
     +item(2,'差がテーマのシリアスBL')
@@ -131,7 +131,7 @@ function viewHome(){
   return '<div class="top-visual"><div class="logo-slot" aria-label="ロゴ（準備中）"></div>'
     +'<div class="kv-slot" aria-label="キービジュアルイラスト（準備中）"></div></div>'
     +'<div class="wrap"><section class="world-intro">'
-    +'<p class="wi-lead">『Fair』と『Rain』の二つの世界から成る『Fairain』<br>その中で紡がれる少年少女達の物語<br>それが『Foresta Blu』です。</p>'
+    +'<p class="wi-lead">『Luce』と『Ombra』の二つの世界から成る『Azzurra』<br>その中で紡がれる少年少女達の物語<br>それが『Azzurra』です。</p>'
     +'<div class="wi-box">'
     +'<p>むかしむかし、『大正』と呼ばれたその時代<br>森の奥の小さな神社に祭られていた神様がいました<br>大した力もない神様は、その土地に住む人間や妖怪達と仲良く暮らしていました</p>'
     +'<p>時は経ち、『平成』と名の付けられた時代が始まったばかりの頃<br>世間では奇妙な病気が流行り始めました</p>'
@@ -140,10 +140,10 @@ function viewHome(){
     +'<p>そして患者の中に一人、『神』に等しい能力を持った少女が現れてしまいました。</p>'
     +'<p>小さな神様は、その少女による世界の崩壊を恐れました<br>かつて友人や愛しい人と過ごした世界を、守り続けたい。</p>'
     +'<p>神様は最期に少しだけ残っていた力で、魔女になった少女全員を世界から追放しました。</p>'
-    +'<p>神様が守ろうとした世界、その名は『Fair』<br>不思議な力が少しだけ残る、平和主義者で溢れた退屈な世界</p>'
-    +'<p>追放された少女達が作り上げた世界、その名は『Rain』<br>特殊な能力を持った人類が争いを繰り返す、残酷な世界</p>'
+    +'<p>神様が守ろうとした世界、その名は『Luce』<br>不思議な力が少しだけ残る、平和主義者で溢れた退屈な世界</p>'
+    +'<p>追放された少女達が作り上げた世界、その名は『Ombra』<br>特殊な能力を持った人類が争いを繰り返す、残酷な世界</p>'
     +'</div></section>'
-    +fairRainWorks()
+    +luceOmbraWorks()
     +'<div class="sns-links">'
     +'<a href="https://x.com/mikurusosaku" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20z"/></svg></a>'
     +'<a href="https://www.instagram.com/_mmmao_bear" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>'
@@ -152,7 +152,7 @@ function viewHome(){
     +'</div>';
 }
 function viewWorks(){
-  return '<div class="wrap">'+fairRainWorks()+'</div>';
+  return '<div class="wrap">'+luceOmbraWorks()+'</div>';
 }
 var charFilter={q:'',work:0};
 function viewChars(){
@@ -359,7 +359,7 @@ function renderSongResults(){
 var NAV=[['#/','TOP','トップ'],['#/works','WORKS','作品'],['#/chars','CHARACTER','キャラクター'],
   ['#/stories','STORY','お話']];
 function renderNav(active){
-  document.getElementById('nav').innerHTML='<a class="brand" href="#/">Foresta <span class="blu">Blu</span><span class="dot">.</span></a>'
+  document.getElementById('nav').innerHTML='<a class="brand" href="#/">Azzurra<span class="dot">.</span></a>'
     +NAV.slice(1).map(function(n){
       return '<a href="'+n[0]+'" class="mi'+(active===n[0]?' on':'')+'"><span class="en">'+n[1]+'</span><span class="jp">'+n[2]+'</span></a>';
     }).join('');

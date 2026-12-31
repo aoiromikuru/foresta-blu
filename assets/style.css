@@ -355,7 +355,7 @@ footer .ttl .blu{color:var(--sky-deep);font-style:italic}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* ---------- top / Fair & Rain ---------- */
+/* ---------- top / Luce & Ombra ---------- */
 .top-visual{max-width:1120px;margin:0 auto;padding:28px 16px 8px}
 .logo-slot{min-height:150px}
 .kv-slot{min-height:min(62svh,560px);border:1px dashed var(--line);border-radius:24px;background:var(--paper2)}

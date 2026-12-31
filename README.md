@@ -1,4 +1,4 @@
-# Foresta Blu（蒼色の庭）
+# Azzurra（蒼色の庭）
 
 一次創作の公式サイト風ホームページです。GitHub Pages で公開し、
 [Pages CMS](https://app.pagescms.org) の管理画面から作品・キャラクター・お話などを
@@ -22,7 +22,7 @@
 
 ## 公開手順（GitHub Pages）
 
-1. GitHub で新しいリポジトリを作る（例：`foresta-blu`）。
+1. GitHub で新しいリポジトリを作る（例：`azzurra`）。
    - 公開サイトにするため、リポジトリは **Public** にします。
    - README や .gitignore の自動追加は不要です（空のリポジトリでOK）。
 2. このフォルダの中身をすべてリポジトリにアップロードする。
@@ -32,7 +32,7 @@
 3. リポジトリの **Settings → Pages** を開く。
    - Source：`Deploy from a branch`
    - Branch：`main` / フォルダ：`/ (root)` を選んで Save。
-4. 数分待つと、`https://<GitHubユーザー名>.github.io/foresta-blu/` で公開されます。
+4. 数分待つと、`https://<GitHubユーザー名>.github.io/azzurra/` で公開されます。
    このリンクを渡せば、誰でも閲覧できます。
 
 ## 編集手順（Pages CMS）
@@ -60,7 +60,7 @@
 フォルダ内で簡易サーバーを起動して確認してください。
 
 ```bash
-cd foresta-blu-site
+cd azzurra-site
 python3 -m http.server 8000
 # ブラウザで http://localhost:8000 を開く
 ```
